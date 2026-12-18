@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-18T11:41:43.136076+00:00</Created>
+        <LastChange>2026-12-18T11:51:16.301568+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="steen_47.jpg" imageWidth="3935" imageHeight="2959">
+    <TextRegion id="eSc_textblock_fe600280"  custom="structure {type:text;}">
+      <Coords points="1996,473 1996,478 1991,478 1991,473 1996,473"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d7ff90a2"  custom="structure {type:text;}">
+      <Coords points="1996,2123 1996,2135 1991,2135 1991,2123 1996,2123"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_e40d9a02"  custom="structure {type:text;}">
+      <Coords points="2002,519 2009,616 1991,623 1991,532 2002,519"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ee0c8b6e"  custom="structure {type:text;}">
+      <Coords points="2029,249 2042,366 2017,392 2004,340 1991,399 1971,302 2029,249"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_8ee5e02b"  custom="structure {type:text;}">
+      <Coords points="2022,2091 2029,2141 2017,2155 2004,2123 2022,2091"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_f52b324f"  custom="structure {type:text;}">
+      <Coords points="2029,552 2035,623 2024,629 2017,598 2029,552"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_81a82573"  custom="structure {type:text;}">
+      <Coords points="2029,1374 2042,1407 2035,1425 2024,1425 2029,1374"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_c5a1aff2"  custom="structure {type:text;}">
+      <Coords points="2377,368 2377,379 2372,379 2372,368 2377,368"/>
+    </TextRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-18T11:41:41.007043+00:00</Created>
+        <LastChange>2026-12-18T11:50:14.517082+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="steen_42.jpg" imageWidth="3989" imageHeight="2990">
+    <TextRegion id="eSc_textblock_1d414e51"  custom="structure {type:text;}">
+      <Coords points="2606,2518 2621,2536 2603,2556 2603,2518 2606,2518"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_52a0dacd"  custom="structure {type:text;}">
+      <Coords points="2857,372 2892,372 2892,390 2847,390 2857,372"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_f4afbb80"  custom="structure {type:text;}">
+      <Coords points="2937,325 2965,325 2972,337 2934,343 2937,325"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_c1abe7fc"  custom="structure {type:text;}">
+      <Coords points="3402,2524 3417,2538 3410,2549 3392,2543 3402,2524"/>
+    </TextRegion>
+  </Page>
+</PcGts>

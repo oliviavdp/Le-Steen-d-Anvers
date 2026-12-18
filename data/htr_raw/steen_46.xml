@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-18T11:41:42.760297+00:00</Created>
+        <LastChange>2026-12-18T11:50:54.391600+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="steen_46.jpg" imageWidth="3939" imageHeight="2976">
+    <TextRegion id="eSc_textblock_cf8cb7bd"  custom="structure {type:text;}">
+      <Coords points="1012,337 1016,337 1016,342 1012,342 1012,337"/>
+    </TextRegion>
+  </Page>
+</PcGts>
