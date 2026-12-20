@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-18T11:41:27.978319+00:00</Created>
-        <LastChange>2026-12-19T12:37:49.496509+00:00</LastChange>
+        <LastChange>2026-12-20T13:58:02.056408+00:00</LastChange>
   </Metadata>
   <Page imageFilename="steen_14.jpg" imageWidth="3890" imageHeight="2954">
     <TextRegion id="eSc_textblock_a86fc911"  custom="structure {type:text;}">
@@ -43,7 +43,7 @@
         <Coords points="2283,628 2283,654 2450,654 2450,653 2530,640 2563,649 2565,649 2567,651 2734,651 2734,649 2736,649 2757,638 2813,646 2814,646 2915,636 2959,648 2960,648 2962,648 3069,636 3130,646 3131,646 3225,633 3302,633 3323,643 3325,643 3327,643 3407,630 3592,630 3612,640 3614,640 3615,640 3617,640 3643,631 3643,615 3638,567 3560,577 3484,569 3482,569 3481,569 3441,589 3415,589 3391,571 3389,571 3387,571 3386,571 3299,590 3187,590 3167,576 3166,576 3164,576 3162,576 3161,576 3130,590 3038,572 3036,572 2946,574 2944,574 2900,592 2745,592 2706,576 2704,576 2703,576 2609,595 2514,595 2453,577 2452,577 2450,577 2448,577 2401,597 2368,580 2366,580 2319,579 2317,579 2315,579 2281,597 2283,628"/>
         <Baseline points="2283,628 3643,615"/>
         <TextEquiv conf="0.954090272125445">
-          <Unicode>On passe sous ce Pont pour attendre la</Unicode>
+          <Unicode>On passe sous ce Pont pour atteindre la</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_5f7df825" custom="structure {type:default;}">
