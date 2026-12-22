@@ -14,7 +14,7 @@
   <profileDesc>
     <handNotes>
       <handNote xml:id="ink" medium="ink">First version in ink.</handNote>
-      <handNote xml:id="pencil" medium="pencil">Revisions in pencil, possibly by Boutry before the print.</handNote>
+      <handNote xml:id="pencil" medium="pencil">Revisions in pencil, by Boutry before the print.</handNote>
     </handNotes>
   </profileDesc>
 </teiHeader>
@@ -922,72 +922,84 @@
     </surface>
   </facsimile>
   <text>
-    <body>
-      <p>
+    <front>
 <pb n="01" facs="#steen_01"/>
-<lb n="1" facs="#z_01_eSc_line_2498130d"/>45.5.37
-<lb n="2" facs="#z_01_eSc_line_391c5c8f"/>LE
+      <div type="binding">
+        <ab type="shelfmark"><lb n="1" facs="#z_01_eSc_line_2498130d"/>45.5.37</ab>
+        <ab type="title"><lb n="2" facs="#z_01_eSc_line_391c5c8f"/>LE
 <lb n="3" facs="#z_01_eSc_line_19c473fa"/>STEEN
-<lb n="4" facs="#z_01_eSc_line_979bedf7"/>D'ANVERS
+<lb n="4" facs="#z_01_eSc_line_979bedf7"/>D'ANVERS</ab>
+      </div>
 <pb n="02" facs="#steen_02"/>
 <pb n="03" facs="#steen_03"/>
-<lb n="1" facs="#z_03_eSc_line_d38ce0ee"/>1878
+      <div type="flyleaf">
+        <ab type="annotation"><lb n="1" facs="#z_03_eSc_line_d38ce0ee"/>1878
 <lb n="2" facs="#z_03_eSc_line_94824459"/>manuscrit original anterieur aux dernières
 <lb n="3" facs="#z_03_eSc_line_65473b8f"/>corrections faites pour l'impression
 <lb n="4" facs="#z_03_eSc_line_dbc84597"/>Eaux-fortes épreuves d'artiste
-<lb n="5" facs="#z_03_eSc_line_b2680edb"/>avant la lettre.
-<lb n="6" facs="#z_03_eSc_line_22182dc3"/>P 61.4
-<lb n="7" facs="#z_03_eSc_line_60cfb480"/>03.02.0322976.7
-<lb n="8" facs="#z_03_eSc_line_51e77635"/>Le Steen d'Anvers
+<lb n="5" facs="#z_03_eSc_line_b2680edb"/>avant la lettre.</ab>
+        <ab type="shelfmark"><lb n="6" facs="#z_03_eSc_line_22182dc3"/>P 61.4
+<lb n="7" facs="#z_03_eSc_line_60cfb480"/>03.02.0322976.7</ab>
+        <ab type="halfTitle"><lb n="8" facs="#z_03_eSc_line_51e77635"/>Le Steen d'Anvers</ab>
+      </div>
 <pb n="04" facs="#steen_04"/>
 <pb n="05" facs="#steen_05"/>
-<lb n="1" facs="#z_05_eSc_line_ebe1d9b3"/>Le Steen d'Anvers
-<lb n="2" facs="#z_05_eSc_line_67d4f64a"/>12 Eaux fortes d'après Nature
-<lb n="3" facs="#z_05_eSc_line_7c127ee6"/>Notice et Plans
-<lb n="4" facs="#z_05_eSc_line_1cc3a85d"/>par
-<lb n="5" facs="#z_05_eSc_line_28b36218"/>Julien Boutry
-<lb n="6" facs="#z_05_eSc_line_7a70f27f"/>ANVERS
-<lb n="7" facs="#z_05_eSc_line_3469854d"/>Le Steen
-<lb n="8" facs="#z_05_eSc_line_7a12ffcb"/>par
-<lb n="9" facs="#z_05_eSc_line_f35722da"/>Julien Boutry
-<lb n="10" facs="#z_05_eSc_line_df5d2a23"/>MDCCCLXXVIII
+      <titlePage type="etched">
+        <docTitle><titlePart type="main"><lb n="6" facs="#z_05_eSc_line_7a70f27f"/>ANVERS
+<lb n="7" facs="#z_05_eSc_line_3469854d"/>Le Steen</titlePart></docTitle>
+        <byline><lb n="8" facs="#z_05_eSc_line_7a12ffcb"/>par
+<docAuthor><lb n="9" facs="#z_05_eSc_line_f35722da"/>Julien Boutry</docAuthor></byline>
+      </titlePage>
+      <titlePage type="manuscript">
+        <docTitle><titlePart type="main"><lb n="1" facs="#z_05_eSc_line_ebe1d9b3"/>Le Steen d'Anvers</titlePart>
+<titlePart type="sub"><lb n="2" facs="#z_05_eSc_line_67d4f64a"/>12 Eaux fortes d'après Nature
+<lb n="3" facs="#z_05_eSc_line_7c127ee6"/>Notice et Plans</titlePart></docTitle>
+        <byline><lb n="4" facs="#z_05_eSc_line_1cc3a85d"/>par
+<docAuthor><lb n="5" facs="#z_05_eSc_line_28b36218"/>Julien Boutry</docAuthor></byline>
+        <docDate when="1878"><lb n="10" facs="#z_05_eSc_line_df5d2a23"/>MDCCCLXXVIII</docDate>
+      </titlePage>
 <pb n="06" facs="#steen_06"/>
-<lb n="1" facs="#z_06_eSc_line_f16ecb2f"/><label type="heading">Préface.</label>
-<lb n="2" facs="#z_06_eSc_line_328a98f6"/>Si après avoir visité les rues nouvelles, les promenades,
+      <div type="preface">
+        <head><lb n="1" facs="#z_06_eSc_line_f16ecb2f"/>Préface.</head>
+<p><lb n="2" facs="#z_06_eSc_line_328a98f6"/>Si après avoir visité les rues nouvelles, les promenades,
 <lb n="3" facs="#z_06_eSc_line_0607b7cf"/>les boulerards et les avenues magnifiques recemment créées
 <lb n="4" facs="#z_06_eSc_line_7f506a38"/>à Anvers, le touriste veut pénétrer dans le cour de
 <lb n="5" facs="#z_06_eSc_line_d6124040"/>La vieille cité ; qu'il ne se laisse point rebuter par
 <lb n="6" facs="#z_06_eSc_line_6f4f8f3d"/>l’aspect misérable et peu engageant des ruelles du
 <lb n="7" facs="#z_06_eSc_line_699445cb"/>quartier pauvre, qu'il suive hardiment les rues qui
 <lb n="8" facs="#z_06_eSc_line_46dbd25d"/>contournent l'hotel de ville et celles qui l'avoisinent
-<lb n="9" facs="#z_06_eSc_line_ff01623e"/>et il sera largement récompensé de sa peine.
-<lb n="10" facs="#z_06_eSc_line_a7664a99"/>De sa visite en ces lieux aujourdhui sombres et
+<lb n="9" facs="#z_06_eSc_line_ff01623e"/>et il sera largement récompensé de sa peine.</p>
+<p><lb n="10" facs="#z_06_eSc_line_a7664a99"/>De sa visite en ces lieux aujourdhui sombres et
 <lb n="11" facs="#z_06_eSc_line_978e6ed2"/>tristes, il rapportera au moins une juste idée de ce
-<lb n="12" facs="#z_06_eSc_line_fd9fff3b"/>qu'etaient au moyen âge nos villes les plus importantes.
-<lb n="13" facs="#z_06_eSc_line_b925e50b"/>Qu'il s'avance de quelques pas dans ce dedale de
+<lb n="12" facs="#z_06_eSc_line_fd9fff3b"/>qu'etaient au moyen âge nos villes les plus importantes.</p>
+<p><lb n="13" facs="#z_06_eSc_line_b925e50b"/>Qu'il s'avance de quelques pas dans ce dedale de
 <lb n="14" facs="#z_06_eSc_line_c9475ac7"/>rues obscures, bordées de ces hautes maisons espagnoles
 <lb n="15" facs="#z_06_eSc_line_8ec7ea84"/>si admirables par leur architecture, il se trouvera
 <lb n="16" facs="#z_06_eSc_line_9182bbe6"/>bientot en face <del hand="#pencil">tout à coup</del> d'un monument dont
 <lb n="17" facs="#z_06_eSc_line_eca47c66"/>l'aspect sinistre fera naitre en lui une sorte de vague
 <lb n="18" facs="#z_06_eSc_line_bf31d064"/>terreur ..... Hélas, c'est un des derniers vestiges de la
-<lb n="19" facs="#z_06_eSc_line_de4b537b"/>cruanté humaine.
-<lb n="20" facs="#z_06_eSc_line_ceff3f58"/>Ce n'est pas de gaité de cour que nous avons
-<lb n="21" facs="#z_06_eSc_line_9ec614db"/>entrepris de décrire et de dessiner le <hi rend="underline">Steen</hi> avec ses
+<lb n="19" facs="#z_06_eSc_line_de4b537b"/>cruanté humaine.</p>
+<p><lb n="20" facs="#z_06_eSc_line_ceff3f58"/>Ce n'est pas de gaité de cour que nous avons
+<lb n="21" facs="#z_06_eSc_line_9ec614db"/>entrepris de décrire et de dessiner le <hi rend="underline" hand="#ink">Steen</hi> avec ses
 <lb n="22" facs="#z_06_eSc_line_1c960d26"/>instruments de torture, mais désireux de ne pas lais-
 <lb n="23" facs="#z_06_eSc_line_5885e44b"/>ses tomber dans l'oubli les vieux souvenirs, nous nous
 <lb n="24" facs="#z_06_eSc_line_f9bcb8f0"/>sommes attaché a reproduire avec la plus <del hand="#ink">grande</del> exacte
 <lb n="25" facs="#z_06_eSc_line_eb6fd2b8"/>vérité avant qu'elles ne disparaissant les dernières traces
 <lb n="26" facs="#z_06_eSc_line_7d8290f7"/>d'une époqe terrible et retracer la place ou tant de
 <lb n="27" facs="#z_06_eSc_line_1922556e"/>martyrs ont souffert des tourments dont nous nous
-<lb n="28" facs="#z_06_eSc_line_6a3aa072"/>aujourd'hui bien de la peine, à nous faire une idée
+<lb n="28" facs="#z_06_eSc_line_6a3aa072"/>aujourd'hui bien de la peine, à nous faire une idée</p>
+      </div>
+    </front>
+    <body>
+      <div type="notice">
 <pb n="07" facs="#steen_07"/>
-<lb n="1" facs="#z_07_eSc_line_2d3197e6"/>1.
-<label type="title"><lb n="2" facs="#z_07_eSc_line_3eeed3c4"/>Notice sur le Steen
-<lb n="3" facs="#z_07_eSc_line_0623f6df"/>d'Anvers.</label>
-<milestone unit="section" n="I"/>
-<label type="sectionNumber"><lb n="4" facs="#z_07_eSc_line_776f4143"/>§ I</label>
-<label type="heading" rend="gothic"><lb n="5" facs="#z_07_eSc_line_b6f8ed6a"/>Le Burcht</label>
-<lb n="6" facs="#z_07_eSc_line_4f5bc9b4"/>Anvers n'a pas toujours été la vaste et
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_07_eSc_line_2d3197e6"/>1.</fw>
+        <head type="main"><lb n="2" facs="#z_07_eSc_line_3eeed3c4"/>Notice sur le Steen
+<lb n="3" facs="#z_07_eSc_line_0623f6df"/>d'Anvers.</head>
+        <div type="section" n="1">
+          <head type="number"><lb n="4" facs="#z_07_eSc_line_776f4143"/>§ I</head>
+          <head type="title"><lb n="5" facs="#z_07_eSc_line_b6f8ed6a"/>Le Burcht</head>
+<p><lb n="6" facs="#z_07_eSc_line_4f5bc9b4"/>Anvers n'a pas toujours été la vaste et
 <lb n="7" facs="#z_07_eSc_line_dd5549fd"/>magnifique cité que nous admirons aujourd'hui
 <lb n="8" facs="#z_07_eSc_line_f88b256e"/>Le <del hand="#pencil">très</del> remarquable <subst><del hand="#pencil">travail</del><add hand="#pencil" place="above">ouvrage</add></subst> du à la plume
 <lb n="9" facs="#z_07_eSc_line_e093aa64"/><subst><del hand="#pencil">du savant</del> <add hand="#pencil" place="above">du</add></subst> Colonel Casterman en collaboration
@@ -996,77 +1008,80 @@
 <lb n="12" facs="#z_07_eSc_line_fd8e96f1"/>Belgique, nous montre la ville d'Anvers
 <lb n="13" facs="#z_07_eSc_line_769a1252"/>restreinte. du X<hi rend="superscript">e</hi> au XIII<hi rend="superscript">e</hi> siècle au seul quar-
 <lb n="14" facs="#z_07_eSc_line_b0e8783d"/>tier de S<hi rend="superscript">te</hi> Walburge où se trouvait le
-<lb n="15" facs="#z_07_eSc_line_06e07988"/><hi rend="underline">Burcht</hi>. "C'est à l'empereur Othon, au
+<lb n="15" facs="#z_07_eSc_line_06e07988"/><hi rend="underline" hand="#ink">Burcht</hi>. "C'est à l'empereur Othon, au
 <lb n="16" facs="#z_07_eSc_line_6100badd"/>X<hi rend="superscript">e</hi> siècle qu'il faut, disent ces auteurs.
 <pb n="08" facs="#steen_08"/>
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="29" facs="#z_08_eSc_line_c463dbac"/>2.</fw>
 <lb n="1" facs="#z_08_eSc_line_34efce58"/>rapporter la construction du vieux Bourg",
 <lb n="2" facs="#z_08_eSc_line_8eb7926e"/>l'antique forteresse qui fut le berceau de
-<lb n="3" facs="#z_08_eSc_line_12738291"/>la superbe capitale flamande.
-<lb n="4" facs="#z_08_eSc_line_f740bcb2"/>Les recherches et les fouilles si habile-
+<lb n="3" facs="#z_08_eSc_line_12738291"/>la superbe capitale flamande.</p>
+<p><lb n="4" facs="#z_08_eSc_line_f740bcb2"/>Les recherches et les fouilles si habile-
 <lb n="5" facs="#z_08_eSc_line_6c166c9f"/>ment dirigées par ces archeologues leur ont
 <lb n="6" facs="#z_08_eSc_line_cb5ebc7e"/>permis de déterminer de la façon la plus
 <lb n="7" facs="#z_08_eSc_line_253aeaee"/>nette et la plus indiscentable, le tracé des
 <lb n="8" facs="#z_08_eSc_line_5ea74fad"/>anciens fossés du <hi rend="underline">Bourg</hi> (en flamand Burcht)
 <lb n="9" facs="#z_08_eSc_line_7d1979f6"/>Ces fossés suivaient les rues du Pont aux An-
 <lb n="10" facs="#z_08_eSc_line_dbe0439b"/>guilles, de l'Ecluse, des Fossés du Bourg et
-<lb n="11" facs="#z_08_eSc_line_a50e7133"/>le trou aux tripes.
-<lb n="12" facs="#z_08_eSc_line_654a32eb"/>L'entrée principale était située du coté
-<lb n="13" facs="#z_08_eSc_line_05678657"/>de l'Escaut, une autre entrée, la <hi rend="underline">Steenpoort</hi>
+<lb n="11" facs="#z_08_eSc_line_a50e7133"/>le trou aux tripes.</p>
+<p><lb n="12" facs="#z_08_eSc_line_654a32eb"/>L'entrée principale était située du coté
+<lb n="13" facs="#z_08_eSc_line_05678657"/>de l'Escaut, une autre entrée, la <hi rend="underline" hand="#ink">Steenpoort</hi>
 <lb n="14" facs="#z_08_eSc_line_87b86dbc"/>se voit encore aujourd'hui à l'extrémité de
 <lb n="15" facs="#z_08_eSc_line_f68dbbcf"/>la rue de la Prison, qu'elle sépare de celle
-<lb n="16" facs="#z_08_eSc_line_b15f0d5f"/>du <hi rend="underline">Steen</hi>. Une, puis ensuite deux autres
-<lb n="17" facs="#z_08_eSc_line_2522b45b"/>portes donnaient accès au Burcht.
-<lb n="18" facs="#z_08_eSc_line_24e891e1"/>Dès le XIV<hi rend="superscript">e</hi> siècle, la ville encore bien res-
+<lb n="16" facs="#z_08_eSc_line_b15f0d5f"/>du <hi rend="underline" hand="#ink">Steen</hi>. Une, puis ensuite deux autres
+<lb n="17" facs="#z_08_eSc_line_2522b45b"/>portes donnaient accès au Burcht.</p>
+<p><lb n="18" facs="#z_08_eSc_line_24e891e1"/>Dès le XIV<hi rend="superscript">e</hi> siècle, la ville encore bien res-
 <lb n="19" facs="#z_08_eSc_line_62c48ce4"/>serrée commmençait cependant à s'étendre et
 <lb n="20" facs="#z_08_eSc_line_84c3df49"/>de fortifiait : Elle avait au XV<hi rend="superscript">e</hi> siècle ses
 <lb n="21" facs="#z_08_eSc_line_5b62a2c4"/>mars et ses tours, et nous voyons en 1416,
 <lb n="22" facs="#z_08_eSc_line_dcaa31a3"/>Jean IV donner l'ordre de relier les fortifica-
-<lb n="23" facs="#z_08_eSc_line_99840abb"/>tions du burcht aux murailles de la ville.
-<lb n="24" facs="#z_08_eSc_line_bca13362"/>Alors, la pioche entame le vieux domaine,
-<lb n="25" facs="#z_08_eSc_line_922e78f6"/>Ce mur de l'impasse du <hi rend="underline">sac</hi> tombe en 1477
+<lb n="23" facs="#z_08_eSc_line_99840abb"/>tions du burcht aux murailles de la ville.</p>
+<p><lb n="24" facs="#z_08_eSc_line_bca13362"/>Alors, la pioche entame le vieux domaine,
+<lb n="25" facs="#z_08_eSc_line_922e78f6"/>Ce mur de l'impasse du <hi rend="underline" hand="#ink">sac</hi> tombe en 1477
 <lb n="26" facs="#z_08_eSc_line_a1d67c6c"/>un pont en fetaé sur le fossé. Chaque jour
 <lb n="27" facs="#z_08_eSc_line_436700fa"/>consacre une nouvelle liberté communale, chaque
-<lb n="28" facs="#z_08_eSc_line_275a2211"/>jour aussi porte son coup a lantique forteresse
-<lb n="29" facs="#z_08_eSc_line_c463dbac"/>2.
+<lb n="28" facs="#z_08_eSc_line_275a2211"/>jour aussi porte son coup a lantique forteresse</p>
 <pb n="09" facs="#steen_09"/>
-<lb n="1" facs="#z_09_eSc_line_b6b593c3"/>3.
-<lb n="2" facs="#z_09_eSc_line_96ca0d81"/>... Enfin le 18 mai 1481, une charte du
-<lb n="3" facs="#z_09_eSc_line_8908e00b"/>seigneur cède le Bourg à la cité d'Anvers.
-<lb n="4" facs="#z_09_eSc_line_ce7c4d6b"/>"Aujourd'hui, dit M. Casterman, il ne
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_09_eSc_line_b6b593c3"/>3.</fw>
+<p><lb n="2" facs="#z_09_eSc_line_96ca0d81"/>... Enfin le 18 mai 1481, une charte du
+<lb n="3" facs="#z_09_eSc_line_8908e00b"/>seigneur cède le Bourg à la cité d'Anvers.</p>
+<p><lb n="4" facs="#z_09_eSc_line_ce7c4d6b"/>"Aujourd'hui, dit M. Casterman, il ne
 <lb n="5" facs="#z_09_eSc_line_8f1f1a61"/>"reste plus de l'antique manoir que la
 <lb n="6" facs="#z_09_eSc_line_717bf85a"/>"Steenpoort flanquée de ses deux tours, une
 <lb n="7" facs="#z_09_eSc_line_5f85a063"/>"troisième tour adossée à l'ancienne prison,
 <lb n="8" facs="#z_09_eSc_line_a13aeb41"/>"et deux autres tours cachées derrière les
-<lb n="9" facs="#z_09_eSc_line_c1243761"/>"maisons de la rue aux Crabes."
-<lb n="10" facs="#z_09_eSc_line_d8a7014f"/>Nécessairement le seigneur avait dans le
-<lb n="11" facs="#z_09_eSc_line_9df39fc5"/>bourg son habitation privée, s'Heeren Steen
+<lb n="9" facs="#z_09_eSc_line_c1243761"/>"maisons de la rue aux Crabes."</p>
+<p><lb n="10" facs="#z_09_eSc_line_d8a7014f"/>Nécessairement le seigneur avait dans le
+<lb n="11" facs="#z_09_eSc_line_9df39fc5"/>bourg son habitation privée, <hi rend="underline" hand="#ink">s'Heeren Steen</hi>
 <lb n="12" facs="#z_09_eSc_line_b6a9fade"/>Elle etait placée tout près de la Steenpoort
 <lb n="13" facs="#z_09_eSc_line_a874cfa8"/>et fut construite, reconstruite plutôt en 1520
 <lb n="14" facs="#z_09_eSc_line_4584685d"/>sous Charles Quint. C'est aujourd'hui la
 <lb n="15" facs="#z_09_eSc_line_2a506340"/>seule partie réellement importante qui sub-
-<lb n="16" facs="#z_09_eSc_line_aa4bbde2"/>siste de la vieille forteresse.
-<lb n="17" facs="#z_09_eSc_line_9cc5a2a4"/>Dès le XIV<hi rend="superscript">e</hi> siècle, le Steen devint prison
+<lb n="16" facs="#z_09_eSc_line_aa4bbde2"/>siste de la vieille forteresse.</p>
+<p><lb n="17" facs="#z_09_eSc_line_9cc5a2a4"/>Dès le XIV<hi rend="superscript">e</hi> siècle, le Steen devint prison
 <lb n="18" facs="#z_09_eSc_line_85000588"/>d'Etat : pendant la domination espagnole,
-<lb n="19" facs="#z_09_eSc_line_5156b1c5"/>??
-<lb n="20" facs="#z_09_eSc_line_a4b02dd3"/>il servit de palais et de prison à l'inquisition
+<note type="marginal" place="left" hand="#pencil"><lb n="19" facs="#z_09_eSc_line_5156b1c5"/>??</note>
+<lb n="20" facs="#z_09_eSc_line_a4b02dd3"/>il servit de <hi rend="underline" hand="#pencil">palais</hi> et de <hi rend="underline" hand="#pencil">prison</hi> à l'<hi rend="underline" hand="#pencil">inquisition</hi>
 <lb n="21" facs="#z_09_eSc_line_8d1dc2a3"/>On sait que durant le gouvernement du
 <lb n="22" facs="#z_09_eSc_line_5396621b"/>duc d'Albe, la religion servit bien souvent
-<lb n="23" facs="#z_09_eSc_line_3ee04fca"/>de présente à des horreurs dont le Steen
-<lb n="24" facs="#z_09_eSc_line_71337b68"/>fut le théatre : l'Etat se trouvant person-
-<lb n="25" facs="#z_09_eSc_line_a5827e6f"/>nifié dans le Sinistre gouverneur des Flandres
-<lb n="26" facs="#z_09_eSc_line_3f3b515c"/>la prison d'Etat devait nécessairement devenir
-<lb n="27" facs="#z_09_eSc_line_1ab85fce"/>la prison religieuse.
-<lb n="28" facs="#z_09_eSc_line_16b93d82"/>Le monument demeura prison jusqu'en 1827
+<lb n="23" facs="#z_09_eSc_line_3ee04fca"/>de présente à des horreurs dont le Steen
+<lb n="24" facs="#z_09_eSc_line_71337b68"/>fut le théatre : l'Etat se trouvant person-
+<lb n="25" facs="#z_09_eSc_line_a5827e6f"/>nifié dans le Sinistre gouverneur des Flandres
+<lb n="26" facs="#z_09_eSc_line_3f3b515c"/>la prison d'Etat devait nécessairement devenir
+<lb n="27" facs="#z_09_eSc_line_1ab85fce"/>la prison religieuse.</p>
+<p><lb n="28" facs="#z_09_eSc_line_16b93d82"/>Le monument demeura prison jusqu'en 1827
 <lb n="29" facs="#z_09_eSc_line_56e22a34"/>et finalement devint en 1862, gracès <subst><add hand="#pencil" place="above">a des</add><del hand="#pencil">aux</del></subst>
-<lb n="30" facs="#z_09_eSc_line_30f8b431"/>efforts intelligents <subst><del hand="#pencil">de la société d'Archéologie</del><add hand="#pencil" place="under">de la Com provinciale des Monuments</add></subst>
+<lb n="30" facs="#z_09_eSc_line_30f8b431"/>efforts intelligents <subst><del hand="#pencil">de la société d'Archéologie</del><add hand="#pencil" place="under">de la Com provinciale des Monuments</add></subst>
 <lb n="31" facs="#z_09_eSc_line_96e7547d"/>Ce qu'il est aujourd'hui, le musée d’antiquités
-<lb n="32" facs="#z_09_eSc_line_69d38e9f"/>de la ville d'Anvers.
+<lb n="32" facs="#z_09_eSc_line_69d38e9f"/>de la ville d'Anvers.</p>
+        </div>
+        <div type="section" n="2">
 <pb n="10" facs="#steen_10"/>
-<lb n="1" facs="#z_10_eSc_line_00e6c44e"/>4.
-<label type="sectionNumber"><lb n="2" facs="#z_10_eSc_line_2ad1cd93"/>§ II</label>
-<label type="heading" rend="gothic"><lb n="3" facs="#z_10_eSc_line_90bfa0c7"/>Le Steen</label>
-<lb n="4" facs="#z_10_eSc_line_9e01e669"/>Extérieur
-<lb n="5" facs="#z_10_eSc_line_d2ac295a"/>En arrivant du quai Van Dyck, par
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_10_eSc_line_00e6c44e"/>4.</fw>
+          <head type="number"><lb n="2" facs="#z_10_eSc_line_2ad1cd93"/>§ II</head>
+          <head type="title"><lb n="3" facs="#z_10_eSc_line_90bfa0c7"/>Le Steen</head>
+          <div type="subsection">
+            <head><lb n="4" facs="#z_10_eSc_line_9e01e669"/>Extérieur</head>
+<p><lb n="5" facs="#z_10_eSc_line_d2ac295a"/>En arrivant du quai Van Dyck, par
 <lb n="6" facs="#z_10_eSc_line_3da34997"/>la rue du Marché aux poissons, on aperçoit
 <lb n="7" facs="#z_10_eSc_line_05a00bd0"/>a gauche deux hautes tourelles demi rondes
 <lb n="8" facs="#z_10_eSc_line_2a37e464"/>que s'élèvent hardiment au dessus des toits
@@ -1074,7 +1089,7 @@
 <lb n="10" facs="#z_10_eSc_line_9669acd4"/>ques pas de plus et le batiment tout entier
 <lb n="11" facs="#z_10_eSc_line_e617a595"/>apparait avec ses vieilles murailles enfumées,
 <lb n="12" facs="#z_10_eSc_line_8643b6ad"/>des etroites fenètres à menaux, des meurtrières
-<lb n="13" facs="#z_10_eSc_line_bd547379"/>et des créneaux. C'est le <hi rend="underline">Steen</hi>. Malheu-
+<lb n="13" facs="#z_10_eSc_line_bd547379"/>et des créneaux. C'est le <hi rend="underline" hand="#ink">Steen</hi>. Malheu-
 <lb n="14" facs="#z_10_eSc_line_445a5a3f"/>reusement, les toitures du marché et les
 <lb n="15" facs="#z_10_eSc_line_314be536"/>boutiques des poissoniers cachent une grande
 <lb n="16" facs="#z_10_eSc_line_eeb5045d"/>partie du vieux manoir et ce n'est qu'en
@@ -1083,78 +1098,83 @@
 <lb n="19" facs="#z_10_eSc_line_b44e5b4e"/>avons cherché à en réussir toutes les parties
 <pb n="11" facs="#steen_11"/>
 <pb n="12" facs="#steen_12"/>
-<lb n="1" facs="#z_12_eSc_line_937b8a0b"/>5.
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_12_eSc_line_937b8a0b"/>5.</fw>
 <lb n="2" facs="#z_12_eSc_line_6b80bb7d"/>pour mettre, dans la gravure ci-jointe
 <lb n="3" facs="#z_12_eSc_line_39f88d6a"/>sous les yeux du lecteur, ce curieux édifice
-<lb n="4" facs="#z_12_eSc_line_4fec4391"/>dans son ensemble.
-<lb n="5" facs="#z_12_eSc_line_8c778147"/>La construction en est massive bien
+<lb n="4" facs="#z_12_eSc_line_4fec4391"/>dans son ensemble.</p>
+<p><lb n="5" facs="#z_12_eSc_line_8c778147"/>La construction en est massive bien
 <lb n="6" facs="#z_12_eSc_line_37a95568"/>qu'harmonieuse, les lignes en sont correctes
 <lb n="7" facs="#z_12_eSc_line_56620443"/>et belles, et les tourelles demi rondes qui
 <lb n="8" facs="#z_12_eSc_line_a263cdf4"/>flanquent les quatre angles, sont d'une archi-
 <lb n="9" facs="#z_12_eSc_line_23827e2b"/>tecture originale comme du reste toutes ces
 <lb n="10" facs="#z_12_eSc_line_1afc8520"/>bàtisses à pignons à escalier, caractère distinc
 <lb n="11" facs="#z_12_eSc_line_7a41b0d5"/>tif des maisons espagnoles de la Flandre. Le
-<lb n="12" facs="#z_12_eSc_line_74c748f5"/>tout est d'ailleurs parfaitement conservé.
-<lb n="13" facs="#z_12_eSc_line_9cf57cc9"/>La base du monument, jusqu'à la hauteur
+<lb n="12" facs="#z_12_eSc_line_74c748f5"/>tout est d'ailleurs parfaitement conservé.</p>
+<p><lb n="13" facs="#z_12_eSc_line_9cf57cc9"/>La base du monument, jusqu'à la hauteur
 <lb n="14" facs="#z_12_eSc_line_9f854a45"/>des premières meurtrières est d'un appareil tout
 <lb n="15" facs="#z_12_eSc_line_52418e9c"/>différent de celui du reste de l'Edifice. Cette
 <lb n="16" facs="#z_12_eSc_line_2ed3cf10"/>partie est des beaucoup la plus ancienne, elle
 <lb n="17" facs="#z_12_eSc_line_1aab7296"/>date probablement, ainsi que la petite poivrière
-<lb n="18" facs="#z_12_eSc_line_4c491e76"/>accolée au batiment, du XIIe siècle, Elle est
+<lb n="18" facs="#z_12_eSc_line_4c491e76"/>accolée au batiment, du XII<hi rend="superscript">e</hi> siècle, Elle est
 <lb n="19" facs="#z_12_eSc_line_6b7c3744"/>dans tous les cas bien antérieure à la partie
 <lb n="20" facs="#z_12_eSc_line_36b2a094"/>supérieures reconstruite, comme nous le disions
-<lb n="21" facs="#z_12_eSc_line_a912d15b"/>plus haut sous Charles quint en 1520.
-<lb n="22" facs="#z_12_eSc_line_09f4fa7a"/>La pierre qui la compose est une pierre
+<lb n="21" facs="#z_12_eSc_line_a912d15b"/>plus haut sous Charles quint en 1520.</p>
+<p><lb n="22" facs="#z_12_eSc_line_09f4fa7a"/>La pierre qui la compose est une pierre
 <lb n="23" facs="#z_12_eSc_line_984f6a2d"/>ferrugineuse d'une couleur brune et d'une soli.
 <lb n="24" facs="#z_12_eSc_line_46076c85"/>dité extrème capable de durer encore bien des
-<lb n="25" facs="#z_12_eSc_line_39f9fd57"/>siècles.
-<lb n="26" facs="#z_12_eSc_line_b11711e6"/>Voir sur ce point le remarquable <subst><del hand="#pencil">ouvrage</del><add hand="#pencil" place="above">rapport</add></subst>
+<lb n="25" facs="#z_12_eSc_line_39f9fd57"/>siècles.</p>
+<p><lb n="26" facs="#z_12_eSc_line_b11711e6"/>Voir sur ce point le remarquable <subst><del hand="#pencil">ouvrage</del><add hand="#pencil" place="above">rapport</add></subst>
 <lb n="27" facs="#z_12_eSc_line_56c337b3"/>de m. le Colonel Wauwermans <add hand="#pencil" place="above">(le Steen, le Bourg et les nouveaux quais d'anvers)</add> <subst><del hand="#pencil">qui</del><add hand="#pencil" place="under">il</add></subst> nous
 <lb n="28" facs="#z_12_eSc_line_60946c80"/>permettra de le remercier de la complaisance
 <lb n="29" facs="#z_12_eSc_line_b5986fd1"/>avec laquelle il a bien voulu mettre à notre
 <lb n="30" facs="#z_12_eSc_line_a2a7d928"/>disposition le fruit de ses int interessants travaux
-<lb n="31" facs="#z_12_eSc_line_070be1de"/><del hand="#pencil">sur le Burcht</del>
+<lb n="31" facs="#z_12_eSc_line_070be1de"/><del hand="#pencil">sur le Burcht</del></p>
 <pb n="13" facs="#steen_13"/>
 <pb n="14" facs="#steen_14"/>
-<lb n="1" facs="#z_14_eSc_line_111fe07c"/>6.
-<lb n="2" facs="#z_14_eSc_line_e0f058a1"/>De la place du marché au poisson, au pied
-<lb n="3" facs="#z_14_eSc_line_03e45f8b"/>du Steen, on voit le <hi rend="underline">Pont de la Prison</hi>
-<lb n="4" facs="#z_14_eSc_line_8f2a3a0c"/>avec son calvaire et des antiques maisons
-<lb n="5" facs="#z_14_eSc_line_567a7444"/>On passe sous ce Pont pour atteindre la
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_14_eSc_line_111fe07c"/>6.</fw>
+<p><lb n="2" facs="#z_14_eSc_line_e0f058a1"/>De la place du marché au poisson, au pied
+<lb n="3" facs="#z_14_eSc_line_03e45f8b"/>du Steen, on voit le <hi rend="underline" hand="#ink">Pont de la Prison</hi>
+<lb n="4" facs="#z_14_eSc_line_8f2a3a0c"/>avec son calvaire et des antiques maisons</p>
+<p><lb n="5" facs="#z_14_eSc_line_567a7444"/>On passe sous ce Pont pour atteindre la
 <lb n="6" facs="#z_14_eSc_line_5f7df825"/>rue du <hi rend="underline">Pont aux anguilles</hi> dont les vieilles
 <lb n="7" facs="#z_14_eSc_line_fa42acc8"/>masures en bois pour la plupart furent
-<lb n="8" facs="#z_14_eSc_line_56209da4"/>construites sur l'ancien fossé du bourg.
-<lb n="9" facs="#z_14_eSc_line_13999942"/>On passe sur ce pont pour arriver à
-<lb n="10" facs="#z_14_eSc_line_83fcd764"/>la Steenpoort.
+<lb n="8" facs="#z_14_eSc_line_56209da4"/>construites sur l'ancien fossé du bourg.</p>
+<p><lb n="9" facs="#z_14_eSc_line_13999942"/>On passe sur ce pont pour arriver à
+<lb n="10" facs="#z_14_eSc_line_83fcd764"/>la Steenpoort.</p>
 <pb n="15" facs="#steen_15"/>
+          </div>
+          <div type="subsection">
 <pb n="16" facs="#steen_16"/>
-<lb n="1" facs="#z_16_eSc_line_ffa3a15b"/>Steenpoort.
-<lb n="2" facs="#z_16_eSc_line_ca8ffd79"/>Suivant vers la gauche, la rue de la Prison
+<fw type="pageNum" place="top-left" hand="#ink">7</fw>
+            <head><lb n="1" facs="#z_16_eSc_line_ffa3a15b"/>Steenpoort.</head>
+<p><lb n="2" facs="#z_16_eSc_line_ca8ffd79"/>Suivant vers la gauche, la rue de la Prison
 <lb n="3" facs="#z_16_eSc_line_a7d998f2"/>On est tout a coup frappé par la vue
-<lb n="4" facs="#z_16_eSc_line_bfba2f50"/>de l'antique <hi rend="underline">Steenpoort</hi> porte ogivale batie
+<lb n="4" facs="#z_16_eSc_line_bfba2f50"/>de l'antique <hi rend="underline" hand="#ink">Steenpoort</hi> porte ogivale batie
 <lb n="5" facs="#z_16_eSc_line_79ae46bd"/>en grès et en pierre ferrugineuse. Elle est
 <lb n="6" facs="#z_16_eSc_line_7e111366"/>noire, enfumée, triste, et sa présence donne
 <lb n="7" facs="#z_16_eSc_line_115ed4ef"/>a la rue toute entière une physionomie étran
-<lb n="8" facs="#z_16_eSc_line_d7ecf1d1"/>gement sombre.
-<lb n="9" facs="#z_16_eSc_line_f5bab7db"/>Laissant à gauche le calvaire que nous
-<lb n="10" facs="#z_16_eSc_line_a7e8830f"/>apercevions tout à l'heure de la place du
-<lb n="11" facs="#z_16_eSc_line_d591183f"/>marché au poisson et dont nous reparlerons, nous
+<lb n="8" facs="#z_16_eSc_line_d7ecf1d1"/>gement sombre.</p>
+<p><lb n="9" facs="#z_16_eSc_line_f5bab7db"/>Laissant à gauche le calvaire que nous
+<lb n="10" facs="#z_16_eSc_line_a7e8830f"/>apercevions tout à l'heure de la place du
+<lb n="11" facs="#z_16_eSc_line_d591183f"/>marché au poisson et dont nous reparlerons, nous
 <lb n="12" facs="#z_16_eSc_line_4907064d"/>trouvons a droite une borne en pierre bleue
-<lb n="13" facs="#z_16_eSc_line_993f7991"/>portant sur la <del hand="#ink">face</del> coté faisant face à la rue
-<lb n="14" facs="#z_16_eSc_line_66117c4f"/>une main assez soigneusement sculptée.
-<lb n="15" facs="#z_16_eSc_line_feb3845d"/>C'est le Blauwe Hemel.
-<lb n="16" facs="#z_16_eSc_line_da9324f7"/>2
+<lb n="13" facs="#z_16_eSc_line_993f7991"/>portant sur la <del hand="#ink">face</del> coté faisant face à la rue
+<lb n="14" facs="#z_16_eSc_line_66117c4f"/>une main assez soigneusement sculptée.</p>
+<p><lb n="15" facs="#z_16_eSc_line_feb3845d"/>C'est le Blauwe Hemel.</p>
+<fw type="unidentified" place="bottom-left"><lb n="16" facs="#z_16_eSc_line_da9324f7"/>2.</fw>
 <pb n="17" facs="#steen_17"/>
+          </div>
+          <div type="subsection">
 <pb n="18" facs="#steen_18"/>
-<lb n="1" facs="#z_18_eSc_line_139ccaf2"/>8.
-<lb n="2" facs="#z_18_eSc_line_c275a8ad"/>Blauwe Hemel
-<lb n="3" facs="#z_18_eSc_line_176ae48e"/>Cette borne est reliée au mur de la
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_18_eSc_line_139ccaf2"/><subst><del>7</del><add>8</add></subst>.</fw>
+            <head><lb n="2" facs="#z_18_eSc_line_c275a8ad"/>Blauwe Hemel</head>
+<p><lb n="3" facs="#z_18_eSc_line_176ae48e"/>Cette borne est reliée au mur de la
 <lb n="4" facs="#z_18_eSc_line_8ff020e1"/>maison voisine par une barre de fer, elle
-<lb n="5" facs="#z_18_eSc_line_c65547f7"/>se rattache par une autre barre à la muraille
+<lb n="5" facs="#z_18_eSc_line_c65547f7"/>se rattache par une autre barre à la muraille
 <lb n="6" facs="#z_18_eSc_line_3f87f871"/>de la voute, enclavant ainsi un petit empla-
 <lb n="7" facs="#z_18_eSc_line_08710a9b"/>cement, une sorte de tribune d'un mètre carré
-<lb n="8" facs="#z_18_eSc_line_4c5db796"/>environs.
-<lb n="9" facs="#z_18_eSc_line_ebb4246c"/>Quelle est cette main? Est ce un rappel
+<lb n="8" facs="#z_18_eSc_line_4c5db796"/>environs.</p>
+<p><lb n="9" facs="#z_18_eSc_line_ebb4246c"/>Quelle est cette main? Est ce un rappel
 <lb n="10" facs="#z_18_eSc_line_aea590fe"/>des armes d'Anvers qui portent comme
 <lb n="11" facs="#z_18_eSc_line_190e38ad"/>on sait deux mains coupées? Est ce la main
 <lb n="12" facs="#z_18_eSc_line_3b491ab1"/>de justice ? ...... Quoiqu'il en soit, la borne
@@ -1162,8 +1182,8 @@
 <lb n="14" facs="#z_18_eSc_line_d7596c43"/>dans le petit espace de terrain dont nous ve-
 <lb n="15" facs="#z_18_eSc_line_074b5641"/>nons de parler, que l'on conduisait les
 <lb n="16" facs="#z_18_eSc_line_de7d3657"/>prisonniers pour leur faire faire des aveux
-<lb n="17" facs="#z_18_eSc_line_23bade46"/>en présence des échevins et du peuple.
-<lb n="18" facs="#z_18_eSc_line_88ec1be9"/>Pendant la torture, le misérable brisé
+<lb n="17" facs="#z_18_eSc_line_23bade46"/>en présence des échevins et du peuple.</p>
+<p><lb n="18" facs="#z_18_eSc_line_88ec1be9"/>Pendant la torture, le misérable brisé
 <lb n="19" facs="#z_18_eSc_line_82c44ae8"/>par des douleurs atroces, anéanti par des
 <lb n="20" facs="#z_18_eSc_line_0d3ed830"/>souffrances sans nom, avouait tout ce qu'on
 <lb n="21" facs="#z_18_eSc_line_edc226bf"/>voulait..,.. mais cela se passait à huis clos
@@ -1172,10 +1192,10 @@
 <lb n="24" facs="#z_18_eSc_line_94d62ddc"/>aveux : de plus il fallait bien qu'il couvrit
 <lb n="25" facs="#z_18_eSc_line_89ff266f"/>en apparence au moins sa responsabilité ....
 <lb n="26" facs="#z_18_eSc_line_5129a411"/>On trainait donc le malheureux, meurtri
-<lb n="27" facs="#z_18_eSc_line_6db131bb"/>2.
+<fw type="unidentified" place="bottom-left"><lb n="27" facs="#z_18_eSc_line_6db131bb"/>2.</fw>
 <pb n="19" facs="#steen_19"/>
-<lb n="1" facs="#z_19_eSc_line_a1b0a6e2"/>9.
-<lb n="2" facs="#z_19_eSc_line_6d158cb7"/>épuisé, mourant, à la sinistre borne, et
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_19_eSc_line_a1b0a6e2"/><subst><del>8</del><add>9</add></subst>.</fw>
+<lb n="2" facs="#z_19_eSc_line_6d158cb7"/>épuisé, mourant, à la sinistre borne, et
 <lb n="3" facs="#z_19_eSc_line_b122db63"/>la il devait renouveler devant le peuple les
 <lb n="4" facs="#z_19_eSc_line_722fe4fd"/><del hand="#ink">aveux</del> révelations qu'il venait de faire au
 <lb n="5" facs="#z_19_eSc_line_7d9757e3"/>milieu et sous la pression des supplices. Alors
@@ -1183,8 +1203,8 @@
 <lb n="7" facs="#z_19_eSc_line_ef7b8a28"/>pour prouvés. Si le patient, n'étant plus
 <lb n="8" facs="#z_19_eSc_line_dff65db4"/>sous l'affreuse impression des tortures reprenait
 <lb n="9" facs="#z_19_eSc_line_2a1d5484"/>un peu de son énergie et se refusait à répéter
-<lb n="10" facs="#z_19_eSc_line_b60482da"/>ses aveux, il était reconduit à la question fus-
-<lb n="11" facs="#z_19_eSc_line_f3654b8d"/>qu'àce qu'enfin il se décidàt à parler devant
+<lb n="10" facs="#z_19_eSc_line_b60482da"/>ses aveux, il était reconduit à la question fus-
+<lb n="11" facs="#z_19_eSc_line_f3654b8d"/>qu'àce qu'enfin il se décidàt à parler devant
 <lb n="12" facs="#z_19_eSc_line_aa8a2b13"/>le public. - Alors seulement les supplices
 <lb n="13" facs="#z_19_eSc_line_adce5279"/>de la torture étaient finis pour lui. "Si le
 <lb n="14" facs="#z_19_eSc_line_c2b872be"/>"coupable, dit m Thys était condamné à la
@@ -1193,25 +1213,25 @@
 <lb n="17" facs="#z_19_eSc_line_31584de3"/>"vant, et à la sortie du Steen, le condamné
 <lb n="18" facs="#z_19_eSc_line_20049f3b"/>"allait s'agenouiller avec le prètre qui l'assistait
 <lb n="19" facs="#z_19_eSc_line_6b52a6f0"/>"au pied du crucifix, et la prètre récitant la
-<lb n="20" facs="#z_19_eSc_line_aa70de56"/>"haute voix la prière des agonisants."
-<lb n="21" facs="#z_19_eSc_line_033fba45"/>Nous avons déja parlé du dit crucifix qui le
+<lb n="20" facs="#z_19_eSc_line_aa70de56"/>"haute voix la prière des agonisants."</p>
+<p><lb n="21" facs="#z_19_eSc_line_033fba45"/>Nous avons déja parlé du dit crucifix qui le
 <lb n="22" facs="#z_19_eSc_line_495e132c"/>trouvait sur le pont aux anguilles et que nous
 <lb n="23" facs="#z_19_eSc_line_8c7f4749"/>avons aperçue étant sur la place du marché au
-<lb n="24" facs="#z_19_eSc_line_ff09a53e"/>poisson.
-<lb n="25" facs="#z_19_eSc_line_4c1ed862"/>Nous savons déja que la poterne devant
+<lb n="24" facs="#z_19_eSc_line_ff09a53e"/>poisson.</p>
+<p><lb n="25" facs="#z_19_eSc_line_4c1ed862"/>Nous savons déja que la poterne devant
 <lb n="26" facs="#z_19_eSc_line_91df98d3"/>laquelle nous nous trouvons était une des portes
 <lb n="27" facs="#z_19_eSc_line_e8e23bae"/>du vieux burcht. L'ogive en est surmontée
-<lb n="28" facs="#z_19_eSc_line_aafdd937"/>d'une pierre bizarre  dont l'origine remonte à
+<lb n="28" facs="#z_19_eSc_line_aafdd937"/>d'une pierre bizarre  dont l'origine remonte à
 <pb n="20" facs="#steen_20"/>
 <pb n="21" facs="#steen_21"/>
-<lb n="1" facs="#z_21_eSc_line_45ab653d"/><subst><del hand="#ink">9</del><add hand="#ink" place="over">10</add></subst>.
-<lb n="2" facs="#z_21_eSc_line_aa6d6715"/>en une époque assurément fort reculée, bien an-
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_21_eSc_line_45ab653d"/><subst><del hand="#ink">9</del><add hand="#ink" place="over">10</add></subst>.</fw>
+<lb n="2" facs="#z_21_eSc_line_aa6d6715"/><add hand="#ink" place="above">en</add> une époque assurément fort reculée, bien an-
 <lb n="3" facs="#z_21_eSc_line_bb502f76"/>térieure, dans tous les cas à la porte elle
-<lb n="4" facs="#z_21_eSc_line_9153fc65"/>mème.
-<lb n="5" facs="#z_21_eSc_line_87c5aed6"/>MM. Casterman et Torfs, nous
+<lb n="4" facs="#z_21_eSc_line_9153fc65"/>mème.</p>
+<p><lb n="5" facs="#z_21_eSc_line_87c5aed6"/>MM. Casterman et Torfs, nous
 <lb n="6" facs="#z_21_eSc_line_b2f32d26"/>montrent la singulière petite figure sculptée
 <lb n="7" facs="#z_21_eSc_line_810d66e5"/>sur cette pierre, considérée tour à tour comme
-<lb n="8" facs="#z_21_eSc_line_99d42338"/>l'effigie du dieu Scandinave <hi rend="underline">Fricco</hi>, reconnais-
+<lb n="8" facs="#z_21_eSc_line_99d42338"/>l'effigie du dieu Scandinave <hi rend="underline" hand="#ink">Fricco</hi>, reconnais-
 <lb n="9" facs="#z_21_eSc_line_b525afaa"/>sable dit on à sa longue chevelure, comme une
 <lb n="10" facs="#z_21_eSc_line_b8fa03da"/>aigle aux ailes éployées, comme un prétendu
 <lb n="11" facs="#z_21_eSc_line_cddebd21"/>dieu <hi rend="underline">Semen</hi> dont la trace ne se trouve ni dans
@@ -1224,46 +1244,50 @@
 <lb n="18" facs="#z_21_eSc_line_de7f88ba"/>etait par trop scandaleuse, nous n'en pou
 <lb n="19" facs="#z_21_eSc_line_c3251d12"/>vons rien dire de plus, et nous nous bornons
 <lb n="20" facs="#z_21_eSc_line_3bb187be"/>à en reproduire ci contre un dessin aussi
-<lb n="21" facs="#z_21_eSc_line_1c1d67b6"/>exact que possible.
-<lb n="22" facs="#z_21_eSc_line_a899926b"/>La poterne une fois traversée, nous sommes
-<lb n="23" facs="#z_21_eSc_line_b8c6c2cf"/>dans la <hi rend="underline">rue du Steen</hi>: a nôtre gauche se
-<lb n="24" facs="#z_21_eSc_line_0716f70c"/>trouve la porte d'entrée de l'ancienne prison.
+<lb n="21" facs="#z_21_eSc_line_1c1d67b6"/>exact que possible.</p>
+<p><lb n="22" facs="#z_21_eSc_line_a899926b"/>La poterne une fois traversée, nous sommes
+<lb n="23" facs="#z_21_eSc_line_b8c6c2cf"/>dans la <hi rend="underline" hand="#ink">rue du Steen</hi>: a nôtre gauche se
+<lb n="24" facs="#z_21_eSc_line_0716f70c"/>trouve la porte d'entrée de l'ancienne prison.</p>
 <pb n="22" facs="#steen_22"/>
+          </div>
+          <div type="subsection">
 <pb n="23" facs="#steen_23"/>
-<lb n="1" facs="#z_23_eSc_line_d8e83801"/>1<subst><del hand="#ink">0</del><add hand="#ink" place="over">1</add></subst>
-<lb n="2" facs="#z_23_eSc_line_f772829b"/>Entrée du Steen.
-<lb n="3" facs="#z_23_eSc_line_821ba4ce"/>La porte du Steen est en ogive très surbaissée
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_23_eSc_line_d8e83801"/>1<subst><del hand="#ink">0</del><add hand="#ink" place="over">1</add></subst></fw>
+            <head><lb n="2" facs="#z_23_eSc_line_f772829b"/>Entrée du Steen.</head>
+<p><lb n="3" facs="#z_23_eSc_line_821ba4ce"/>La porte du Steen est en ogive très surbaissée
 <lb n="4" facs="#z_23_eSc_line_352bf86b"/>Elle est surmontée de culs de lampe puis de
 <lb n="5" facs="#z_23_eSc_line_4e2a68e3"/>deux cartouches portant les armes et l'emprise
-<lb n="6" facs="#z_23_eSc_line_c1528d05"/>de Charles Quint -
-<lb n="7" facs="#z_23_eSc_line_e961768f"/>Au dessus se trouvent trois fenètres ogiva
+<lb n="6" facs="#z_23_eSc_line_c1528d05"/>de Charles Quint -</p>
+<p><lb n="7" facs="#z_23_eSc_line_e961768f"/>Au dessus se trouvent trois fenètres ogiva
 <lb n="8" facs="#z_23_eSc_line_901fd812"/>les également très surbaissées qui eclairaient
 <lb n="9" facs="#z_23_eSc_line_48088811"/>autrefois la chapelle. -A gauche, sont au
 <lb n="10" facs="#z_23_eSc_line_1ecfe41f"/>rez de chaussée, comme au premier étage des
 <lb n="11" facs="#z_23_eSc_line_8b1e2075"/>fenètres grillées par où deux salles de la
-<lb n="12" facs="#z_23_eSc_line_e68d2354"/>prison des femmmes seraient leur jour.
-<del hand="#pencil"><lb n="13" facs="#z_23_eSc_line_a731fba9"/>C'est aujourd'hui le logement des gardiens
-<lb n="14" facs="#z_23_eSc_line_92fa5801"/>du musée.</del>
-<lb n="15" facs="#z_23_eSc_line_db9a8652"/>A droite, au rez de chaussée, deux fenètres
+<lb n="12" facs="#z_23_eSc_line_e68d2354"/>prison des femmmes seraient leur jour.</p>
+<p><del hand="#pencil"><lb n="13" facs="#z_23_eSc_line_a731fba9"/>C'est aujourd'hui le logement des gardiens
+<lb n="14" facs="#z_23_eSc_line_92fa5801"/>du musée.</del></p>
+<p><lb n="15" facs="#z_23_eSc_line_db9a8652"/>A droite, au rez de chaussée, deux fenètres
 <lb n="16" facs="#z_23_eSc_line_75a678a5"/>et une petite porte ; au premier étage, trois
 <lb n="17" facs="#z_23_eSc_line_2229d69e"/>fenètres, éclairaient certaines salles de la prison
-<lb n="18" facs="#z_23_eSc_line_624fde98"/>des hommes et la geôle.
-<lb n="19" facs="#z_23_eSc_line_fc58053d"/>Ces fenètres sont carrées er sont loin d'avoir
+<lb n="18" facs="#z_23_eSc_line_624fde98"/>des hommes et la geôle.</p>
+<p><lb n="19" facs="#z_23_eSc_line_fc58053d"/>Ces fenètres sont carrées er sont loin d'avoir
 <lb n="20" facs="#z_23_eSc_line_1a0b2268"/>l'élégance des fenètres du premier étage et
 <lb n="21" facs="#z_23_eSc_line_fcef71a9"/>de la grande porte, bien qu'elles aient, elles
-<lb n="22" facs="#z_23_eSc_line_3cb53ead"/>aussi leur cachet.
+<lb n="22" facs="#z_23_eSc_line_3cb53ead"/>aussi leur cachet.</p>
 <pb n="24" facs="#steen_24"/>
+          </div>
+          <div type="subsection">
 <pb n="25" facs="#steen_25"/>
-<lb n="1" facs="#z_25_eSc_line_30b463bf"/>1<subst><del>1</del><add hand="#pencil" place="over">2</add></subst>.
-<lb n="2" facs="#z_25_eSc_line_16a69739"/>Cour et Rez de Chaussée
-<lb n="3" facs="#z_25_eSc_line_d451132c"/>La porte étant généralement ouverté à tou
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_25_eSc_line_30b463bf"/>1<subst><del>1</del><add hand="#pencil" place="over">2</add></subst>.</fw>
+            <head><lb n="2" facs="#z_25_eSc_line_16a69739"/>Cour et Rez de Chaussée</head>
+<p><lb n="3" facs="#z_25_eSc_line_d451132c"/>La porte étant généralement ouverté à tou
 <lb n="4" facs="#z_25_eSc_line_05568677"/>tes les heures de la journée, on peut de la
 <lb n="5" facs="#z_25_eSc_line_620cb5ca"/>rue même embrasser d'un coup d'oil la
 <lb n="6" facs="#z_25_eSc_line_105739c2"/>cour toute entière, véritable bijou admira-
 <lb n="7" facs="#z_25_eSc_line_64becee3"/>blement aménagé par les soins de M. Génard,
-<lb n="8" facs="#z_25_eSc_line_aa647c34"/>le savant <add hand="#pencil" place="above">architecte e</add>t secrétaire de la commission du
-<lb n="9" facs="#z_25_eSc_line_665b8ba1"/>musée d'antiquités.
-<lb n="10" facs="#z_25_eSc_line_de4fbcf6"/>M Génard a eu la très heureuse idée
+<lb n="8" facs="#z_25_eSc_line_aa647c34"/>le savant <add hand="#pencil" place="above">architecte et</add> secrétaire de la commission du
+<lb n="9" facs="#z_25_eSc_line_665b8ba1"/>musée d'antiquités.</p>
+<p><lb n="10" facs="#z_25_eSc_line_de4fbcf6"/>M Génard a eu la très heureuse idée
 <lb n="11" facs="#z_25_eSc_line_b96bd4d7"/>de réunir dans cette cour un certain nombre
 <lb n="12" facs="#z_25_eSc_line_f15e0aa6"/>des plus belles colonnes en pierre bleue de
 <lb n="13" facs="#z_25_eSc_line_93a34f68"/>l'ancienne bourse, ce qui lui donne un aspect
@@ -1282,37 +1306,37 @@
 <lb n="26" facs="#z_25_eSc_line_e17ff02c"/>d'une belle fenètre en ogive surbaissée divisée
 <lb n="27" facs="#z_25_eSc_line_131ff0b5"/>en quatre compartiments par trois montants
 <pb n="26" facs="#steen_26"/>
-<lb n="1" facs="#z_26_eSc_line_0ff9825f"/>1<subst><add hand="#pencil" place="over">2</add><del>3</del></subst>.
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_26_eSc_line_0ff9825f"/>1<subst><add hand="#pencil" place="over">2</add><del>3</del></subst>.</fw>
 <lb n="2" facs="#z_26_eSc_line_ae0f8dfc"/>de pierre fort élégants, une porte donne
-<lb n="3" facs="#z_26_eSc_line_cf8d8626"/>accès tout auprès à la salle n°1.
-<lb n="4" facs="#z_26_eSc_line_e54dcb41"/>Au premier étage, une fenètre en tout
+<lb n="3" facs="#z_26_eSc_line_cf8d8626"/>accès tout auprès à la salle n°1.</p>
+<p><lb n="4" facs="#z_26_eSc_line_e54dcb41"/>Au premier étage, une fenètre en tout
 <lb n="5" facs="#z_26_eSc_line_dcbc89c1"/>semblable a celle du bas et lui correspondant
 <lb n="6" facs="#z_26_eSc_line_a6f7a4b4"/>exactement ; une petite fenetre carrée correspond
-<lb n="7" facs="#z_26_eSc_line_f9ca9e85"/>à la porte d'entrée.
-<lb n="8" facs="#z_26_eSc_line_79e14416"/>A gauche l'ancienne prison des femmes,
+<lb n="7" facs="#z_26_eSc_line_f9ca9e85"/>à la porte d'entrée.</p>
+<p><lb n="8" facs="#z_26_eSc_line_79e14416"/>A gauche l'ancienne prison des femmes,
 <lb n="9" facs="#z_26_eSc_line_ee0746c5"/>Aujourd'hui logement du gardier du musée. On
 <lb n="10" facs="#z_26_eSc_line_78bebc21"/>y entre par deux portes vitrées en ogive surbais-
 <lb n="11" facs="#z_26_eSc_line_33b47801"/>sée fort élégantes. - Au premier étage trois
 <lb n="12" facs="#z_26_eSc_line_cf45f59e"/>fenètres ouvrent sur la cour. On aperçoit aussi
-<lb n="13" facs="#z_26_eSc_line_628a3110"/>quelques lucarnes.
-<lb n="14" facs="#z_26_eSc_line_7a09674e"/>C'est la seule partie de l'édifice qui ait été
+<lb n="13" facs="#z_26_eSc_line_628a3110"/>quelques lucarnes.</p>
+<p><lb n="14" facs="#z_26_eSc_line_7a09674e"/>C'est la seule partie de l'édifice qui ait été
 <lb n="15" facs="#z_26_eSc_line_498f672d"/>un peu modifiée lors des réparations qui y ont
 <lb n="16" facs="#z_26_eSc_line_7f7d9c36"/>été récemment faites. Une poutre de bois qui
 <lb n="17" facs="#z_26_eSc_line_3be2013f"/>se trouvait audessus des deux portes vitrées a été
 <lb n="18" facs="#z_26_eSc_line_530c2b04"/>remplacée, à cause de son manque de solidité,
 <lb n="19" facs="#z_26_eSc_line_c86286fb"/>par des pierres cimentées. Le style du batiment
-<lb n="20" facs="#z_26_eSc_line_61b7ec17"/>n'a d'ailleurs subi aucune altération.
-<lb n="21" facs="#z_26_eSc_line_a12c94fd"/>Enfin, audessus de la grande porte, se trouve
+<lb n="20" facs="#z_26_eSc_line_61b7ec17"/>n'a d'ailleurs subi aucune altération.</p>
+<p><lb n="21" facs="#z_26_eSc_line_a12c94fd"/>Enfin, audessus de la grande porte, se trouve
 <lb n="22" facs="#z_26_eSc_line_5faa197f"/>une belle fenètre, identique à celle du mur de
-<lb n="23" facs="#z_26_eSc_line_3fc62f5f"/>face. C'est la fenètre de la Chapelle.
-<lb n="24" facs="#z_26_eSc_line_4e96694a"/>Toute la cour est remplie d'objets curieux
+<lb n="23" facs="#z_26_eSc_line_3fc62f5f"/>face. C'est la fenètre de la Chapelle.</p>
+<p><lb n="24" facs="#z_26_eSc_line_4e96694a"/>Toute la cour est remplie d'objets curieux
 <lb n="25" facs="#z_26_eSc_line_23ec7975"/>pour la plupart en pierres et dont l'explication
 <lb n="26" facs="#z_26_eSc_line_445daabf"/>se trouve au catalogue publié par M Génard
-<lb n="27" facs="#z_26_eSc_line_1269b242"/>en 1876.
+<lb n="27" facs="#z_26_eSc_line_1269b242"/>en 1876.</p>
 <pb n="27" facs="#steen_27"/>
 <pb n="28" facs="#steen_28"/>
-<lb n="1" facs="#z_28_eSc_line_b50fa578"/>14.
-<lb n="2" facs="#z_28_eSc_line_bf7a9c9e"/>On ne se defend pas facilement d'une im
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_28_eSc_line_b50fa578"/>14.</fw>
+<p><lb n="2" facs="#z_28_eSc_line_bf7a9c9e"/>On ne se defend pas facilement d'une im
 <lb n="3" facs="#z_28_eSc_line_1cd8ba5c"/>pression pénible en passant le seuil du
 <lb n="4" facs="#z_28_eSc_line_f8884db6"/>Steen. Malgré soi on se sent le cour
 <lb n="5" facs="#z_28_eSc_line_a5099057"/>serré en pensant que là, au mépris de
@@ -1321,63 +1345,65 @@
 <lb n="8" facs="#z_28_eSc_line_d9d8c729"/>et de charité, l'homme épuisait les ressources
 <lb n="9" facs="#z_28_eSc_line_a47f51df"/>de l'intelligence qu'il tient de Dieu, à
 <lb n="10" facs="#z_28_eSc_line_b73524bb"/>chercher les moyens de faire souffrir les
-<lb n="11" facs="#z_28_eSc_line_074ae64c"/>autres !....
-<lb n="12" facs="#z_28_eSc_line_adf21000"/>En entrant dans la cour, on trouve à gau-
+<lb n="11" facs="#z_28_eSc_line_074ae64c"/>autres !....</p>
+<p><lb n="12" facs="#z_28_eSc_line_adf21000"/>En entrant dans la cour, on trouve à gau-
 <lb n="13" facs="#z_28_eSc_line_a239eb05"/>che une borne en pierre audessus de laquelle
 <lb n="14" facs="#z_28_eSc_line_402a8431"/>un collier de fer à charnière est attaché au
-<lb n="15" facs="#z_28_eSc_line_5769467c"/>mur. C'était le carcan d'instruction.
-<lb n="16" facs="#z_28_eSc_line_e7c0845e"/>Saisi et appréhendé dans la rue par quel
+<lb n="15" facs="#z_28_eSc_line_5769467c"/>mur. C'était le carcan d'instruction.</p>
+<p><lb n="16" facs="#z_28_eSc_line_e7c0845e"/>Saisi et appréhendé dans la rue par quel
 <lb n="17" facs="#z_28_eSc_line_e511ea9b"/>ques escogriffes, baillonné, garrotté, le malheu
 <lb n="18" facs="#z_28_eSc_line_cb43b41e"/>reux était amené, là, assis sur la borne, le
 <lb n="19" facs="#z_28_eSc_line_84ee6a86"/>cou attaché au collier. Un magistrat instructeur
 <lb n="20" facs="#z_28_eSc_line_a55cd115"/>lui faisait subir un premier interrogatoire : de
-<lb n="21" facs="#z_28_eSc_line_519beb42"/>là il était conduit dans la prison.
-<lb n="22" facs="#z_28_eSc_line_160ba6de"/>Le carcan est encore tel qu'il était jadis,
-<lb n="23" facs="#z_28_eSc_line_1a3daeb3"/>le cadenas seul a disparu.
-<lb n="24" facs="#z_28_eSc_line_af8cd921"/>A gauche encore, un peu plus haut, com-
+<lb n="21" facs="#z_28_eSc_line_519beb42"/>là il était conduit dans la prison.</p>
+<p><lb n="22" facs="#z_28_eSc_line_160ba6de"/>Le carcan est encore tel qu'il était jadis,
+<lb n="23" facs="#z_28_eSc_line_1a3daeb3"/>le cadenas seul a disparu.</p>
+<p><lb n="24" facs="#z_28_eSc_line_af8cd921"/>A gauche encore, un peu plus haut, com-
 <lb n="25" facs="#z_28_eSc_line_c84ebb24"/>me aussi à droite de la cour, deux plaques
 <lb n="26" facs="#z_28_eSc_line_132c308b"/>de marbre sont incrustées dans la muraille
 <lb n="27" facs="#z_28_eSc_line_89418586"/>pour perpétuer le souvenir de fondations fai
 <lb n="28" facs="#z_28_eSc_line_90d20f30"/>tes au XV<hi rend="superscript">e</hi> siècle par Elisabeth Van Wyneghem
 <pb n="29" facs="#steen_29"/>
-<lb n="1" facs="#z_29_eSc_line_7d221580"/>15
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_29_eSc_line_7d221580"/>15</fw>
 <lb n="2" facs="#z_29_eSc_line_035f8e42"/>et pierre pot en faveur des prisonniers pau-
 <lb n="3" facs="#z_29_eSc_line_59d56887"/>vres détenus au Steen (Cataloque de M Génard
-<lb n="4" facs="#z_29_eSc_line_46d7f430"/>p. 14)
-<lb n="5" facs="#z_29_eSc_line_9818656f"/>Au centre de la cour se trouve une grille
+<lb n="4" facs="#z_29_eSc_line_46d7f430"/>p. 14)</p>
+<p><lb n="5" facs="#z_29_eSc_line_9818656f"/>Au centre de la cour se trouve une grille
 <lb n="6" facs="#z_29_eSc_line_8bbbfacf"/>de fer, fermant le soupirail d'un caveau où
 <lb n="7" facs="#z_29_eSc_line_2a8bec37"/>étaient jetés provisoirement les corps des pri-
-<lb n="8" facs="#z_29_eSc_line_65214200"/>sonniers après les exécutions.
-<lb n="9" facs="#z_29_eSc_line_a7cea4fe"/>Au fond de la cour, la porte dont nous
+<lb n="8" facs="#z_29_eSc_line_65214200"/>sonniers après les exécutions.</p>
+<p><lb n="9" facs="#z_29_eSc_line_a7cea4fe"/>Au fond de la cour, la porte dont nous
 <lb n="10" facs="#z_29_eSc_line_69f7a150"/>avons déja parlé, donnait accés à une salle
 <lb n="11" facs="#z_29_eSc_line_6c6108c6"/>assez spacieuse et artistement voutée qui était
 <lb n="12" facs="#z_29_eSc_line_9d229188"/>affectée aux prisonniers qui ne pouvaient payer
-<lb n="13" facs="#z_29_eSc_line_ebacd08a"/>leurs frais d'entretien <hi rend="underline">Geemen Steen</hi>. Une sim-
+<lb n="13" facs="#z_29_eSc_line_ebacd08a"/>leurs frais d'entretien <hi rend="underline" hand="#ink">Geemen Steen</hi>. Une sim-
 <lb n="14" facs="#z_29_eSc_line_80ccd11e"/>ple banquette régnait le long des murs, on n'y
-<lb n="15" facs="#z_29_eSc_line_9a3dc8a9"/>voyait point de lits .... n'était<del hand="#ink">e</del> ce pas assez
+<lb n="15" facs="#z_29_eSc_line_9a3dc8a9"/>voyait point de lits .... n'était<del hand="#ink">e</del> ce pas assez
 <lb n="16" facs="#z_29_eSc_line_4db42ee4"/>pour des prisonniers qui ne payaient pas ! Il
 <lb n="17" facs="#z_29_eSc_line_e1eed08a"/>est vrai qu'ils ne restaient pas longtemps là
-<lb n="18" facs="#z_29_eSc_line_1e41f731"/>on allait vite en besogne, au moyen age.
-<lb n="19" facs="#z_29_eSc_line_d58b5d44"/>A coté de cette première salle, se trouvait
-<lb n="20" facs="#z_29_eSc_line_1f720d97"/>la <hi rend="underline">Pistool</hi> salle n°2 réservée comme son nom
-<lb n="21" facs="#z_29_eSc_line_1faacb8c"/>l'indique aux prisonniers qui pouvaient payer
-<lb n="22" facs="#z_29_eSc_line_318f01b5"/>Un corridor sépare la pistool de la 3<hi rend="superscript">e</hi>
+<lb n="18" facs="#z_29_eSc_line_1e41f731"/>on allait vite en besogne, au moyen age.</p>
+<p><lb n="19" facs="#z_29_eSc_line_d58b5d44"/>A coté de cette première salle, se trouvait
+<lb n="20" facs="#z_29_eSc_line_1f720d97"/>la <hi rend="underline" hand="#ink">Pistool</hi> salle n°2 réservée comme son nom
+<lb n="21" facs="#z_29_eSc_line_1faacb8c"/>l'indique aux prisonniers qui pouvaient payer</p>
+<p><lb n="22" facs="#z_29_eSc_line_318f01b5"/>Un corridor sépare la pistool de la 3<hi rend="superscript">e</hi>
 <lb n="23" facs="#z_29_eSc_line_601c104e"/>salle. Il s'y trouve un escalier tournant en
-<lb n="24" facs="#z_29_eSc_line_60c283e4"/>pierre conduisant aux caves et au 1<hi rend="superscript">er</hi> Etage.
-<lb n="25" facs="#z_29_eSc_line_fed7a43c"/>Nous avons déja dit que à gauche se
+<lb n="24" facs="#z_29_eSc_line_60c283e4"/>pierre conduisant aux caves et au 1<hi rend="superscript">er</hi> Etage.</p>
+<p><lb n="25" facs="#z_29_eSc_line_fed7a43c"/>Nous avons déja dit que à gauche se
 <lb n="26" facs="#z_29_eSc_line_f4a0ef8a"/>trouvent les salles reservées aux femmes, l'une
 <lb n="27" facs="#z_29_eSc_line_9fb751f1"/>était sans doute affectée à celles qui pouvaient
 <pb n="30" facs="#steen_30"/>
-<lb n="1" facs="#z_30_eSc_line_9d1421c6"/>16
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_30_eSc_line_9d1421c6"/>16</fw>
 <lb n="2" facs="#z_30_eSc_line_46352c0d"/>payer leurs frais d'entretien, l'autre à celles qui
-<lb n="3" facs="#z_30_eSc_line_8f6a727f"/>ne le pouvaient pas.
-<lb n="4" facs="#z_30_eSc_line_70733f13"/>De même que dans le batiment de droite,
+<lb n="3" facs="#z_30_eSc_line_8f6a727f"/>ne le pouvaient pas.</p>
+<p><lb n="4" facs="#z_30_eSc_line_70733f13"/>De même que dans le batiment de droite,
 <lb n="5" facs="#z_30_eSc_line_37129c90"/>un escalier tournant conduit au premier étage
-<lb n="6" facs="#z_30_eSc_line_d50467dd"/>et aux caves.
-<lb n="7" facs="#z_30_eSc_line_24fc5da9"/>C'est la que se trouve aujourdhui le logement
-<lb n="8" facs="#z_30_eSc_line_48ce04e0"/>des gardiens du musée d'antiquités.
-<lb n="9" facs="#z_30_eSc_line_a68377b9"/>Premier Etage.
-<lb n="10" facs="#z_30_eSc_line_c48afda8"/>Gravissant l'escalier de la partie droite du
+<lb n="6" facs="#z_30_eSc_line_d50467dd"/>et aux caves.</p>
+<p><lb n="7" facs="#z_30_eSc_line_24fc5da9"/>C'est la que se trouve aujourdhui le logement
+<lb n="8" facs="#z_30_eSc_line_48ce04e0"/>des gardiens du musée d'antiquités.</p>
+          </div>
+          <div type="subsection">
+            <head><lb n="9" facs="#z_30_eSc_line_a68377b9"/>Premier Etage.</head>
+<p><lb n="10" facs="#z_30_eSc_line_c48afda8"/>Gravissant l'escalier de la partie droite du
 <lb n="11" facs="#z_30_eSc_line_8f8ce440"/>batiment, nous remarquons une porte aujour-
 <lb n="12" facs="#z_30_eSc_line_8b71f666"/>d'hui clouée donnant sur l'une des marches
 <lb n="13" facs="#z_30_eSc_line_382eb06c"/>La position de cette porte placée précisement
@@ -1387,11 +1413,12 @@
 <lb n="17" facs="#z_30_eSc_line_34a0f7a8"/>accès à un cachot fort étroit analogue à celui
 <lb n="18" facs="#z_30_eSc_line_25c16672"/>qu'il nous est permis de visiter plus bas, et
 <lb n="19" facs="#z_30_eSc_line_055cdf35"/>destiné sans doute à quelque genre de supplice
-<lb n="20" facs="#z_30_eSc_line_fd620bda"/>particulier.
-<lb n="21" facs="#z_30_eSc_line_465bd9ae"/>La disposition du premier étage est absolu
+<lb n="20" facs="#z_30_eSc_line_fd620bda"/>particulier.</p>
+<p><lb n="21" facs="#z_30_eSc_line_465bd9ae"/>La disposition du premier étage est absolu
 <lb n="22" facs="#z_30_eSc_line_ab17b0b4"/>ment la meème que celle du Rez de chaussée
 <lb n="23" facs="#z_30_eSc_line_97d6778e"/>on y retrouve une salle voutée semblable à
 <pb n="31" facs="#steen_31"/>
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="20" facs="#z_31_eSc_line_78a8b095"/>17</fw>
 <lb n="1" facs="#z_31_eSc_line_23d7e565"/>la salle n°1 et que comme elle servait de
 <lb n="2" facs="#z_31_eSc_line_befbe66e"/>Geemen Steen, Une salle pour les prisonniers
 <lb n="3" facs="#z_31_eSc_line_1d2b47fe"/>qui payaient, une salle enfin audessus de la
@@ -1405,17 +1432,18 @@
 <lb n="11" facs="#z_31_eSc_line_0e98a6de"/>facilement vus de tous les prisonniers sans que
 <lb n="12" facs="#z_31_eSc_line_79e3c0f0"/>aucun d'eux dùt sortir du lieu où il était dé-
 <lb n="13" facs="#z_31_eSc_line_740157c1"/>tenu. Le plan n°2 donnera une idée de cette
-<lb n="14" facs="#z_31_eSc_line_93bd95a4"/>disposition.
-<lb n="15" facs="#z_31_eSc_line_25643b6e"/>Le premion étage du batiment de gauche
+<lb n="14" facs="#z_31_eSc_line_93bd95a4"/>disposition.</p>
+<p><lb n="15" facs="#z_31_eSc_line_25643b6e"/>Le premion étage du batiment de gauche
 <lb n="16" facs="#z_31_eSc_line_fd06f4f2"/>est distribué de la mème facon que le rez de
 <lb n="17" facs="#z_31_eSc_line_7bb2904f"/>chaussée : les deux salles y étaient également
 <lb n="18" facs="#z_31_eSc_line_e11ae3e7"/>affectées aux femmes, l'une à celles qui payaient
-<lb n="19" facs="#z_31_eSc_line_6990d068"/>l'autre aux pauvres.
-<lb n="20" facs="#z_31_eSc_line_78a8b095"/>17
+<lb n="19" facs="#z_31_eSc_line_6990d068"/>l'autre aux pauvres.</p>
+          </div>
+          <div type="subsection">
 <pb n="32" facs="#steen_32"/>
-<lb n="1" facs="#z_32_eSc_line_66c12e62"/>18
-<lb n="2" facs="#z_32_eSc_line_290f79e2"/>Caves et Cachots
-<lb n="3" facs="#z_32_eSc_line_b06920b1"/>En descendant l'escalier du batiment de
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_32_eSc_line_66c12e62"/>18</fw>
+            <head><lb n="2" facs="#z_32_eSc_line_290f79e2"/>Caves et Cachots</head>
+<p><lb n="3" facs="#z_32_eSc_line_b06920b1"/>En descendant l'escalier du batiment de
 <lb n="4" facs="#z_32_eSc_line_d236cf68"/>droite, nous trouvons tout d'abord avant d'arri
 <lb n="5" facs="#z_32_eSc_line_9cc76d95"/>ver aux caves, une porte à laquelle nous fai-
 <lb n="6" facs="#z_32_eSc_line_fbc34a07"/>sions allusion quelques lignes plus haut : Elle
@@ -1428,11 +1456,11 @@
 <lb n="13" facs="#z_32_eSc_line_ab3a449a"/>parfaitement visible empèchaient tout mouve
 <lb n="14" facs="#z_32_eSc_line_9a65bfe7"/>ment. La porte une fois fermée, l'air manquait
 <lb n="15" facs="#z_32_eSc_line_8e3e5fd9"/>bien vite et la mort ne devait guères tarder à
-<lb n="16" facs="#z_32_eSc_line_e3a68eaa"/>venir .....
-<lb n="17" facs="#z_32_eSc_line_1e8a50ff"/>Au bas de l'escalier on voit une dalle de
+<lb n="16" facs="#z_32_eSc_line_e3a68eaa"/>venir .....</p>
+<p><lb n="17" facs="#z_32_eSc_line_1e8a50ff"/>Au bas de l'escalier on voit une dalle de
 <lb n="18" facs="#z_32_eSc_line_bcbda73c"/>forme circulaire, d'un mètre de diamètre envei-
-<lb n="19" facs="#z_32_eSc_line_832685e5"/>rons portant à son centre un anneau de fer
-<lb n="20" facs="#z_32_eSc_line_d16c65e1"/>Selon les uns cettes pierre servait simplement
+<lb n="19" facs="#z_32_eSc_line_832685e5"/>rons portant à son centre un anneau de fer</p>
+<p><lb n="20" facs="#z_32_eSc_line_d16c65e1"/>Selon les uns cettes pierre servait simplement
 <lb n="21" facs="#z_32_eSc_line_70debda6"/>a boucher un réceptacle d'immondices, suivant
 <lb n="22" facs="#z_32_eSc_line_f33830da"/>les autres, elle fermait un trou par lequel
 <lb n="23" facs="#z_32_eSc_line_499526d7"/>etaient précepités, soir dans l'eau, soit dans une
@@ -1441,10 +1469,11 @@
 <lb n="26" facs="#z_32_eSc_line_4520a97d"/>du burcht donnerait à cette seconde supposition
 <lb n="27" facs="#z_32_eSc_line_ec19a1a6"/>un certain caractère de vraisemblance.
 <pb n="33" facs="#steen_33"/>
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="30" facs="#z_33_eSc_line_7948d974"/>19</fw>
 <lb n="1" facs="#z_33_eSc_line_62bb774e"/>On sait, en effet qu'à cette époque il était
 <lb n="2" facs="#z_33_eSc_line_4d855984"/>d'usage de maintenir pleins d'eau les fossés qui
-<lb n="3" facs="#z_33_eSc_line_13637125"/>entouraient les fortifcations.
-<lb n="4" facs="#z_33_eSc_line_bba45845"/>A droite une porte s'ouvre sur une salle
+<lb n="3" facs="#z_33_eSc_line_13637125"/>entouraient les fortifcations.</p>
+<p><lb n="4" facs="#z_33_eSc_line_bba45845"/>A droite une porte s'ouvre sur une salle
 <lb n="5" facs="#z_33_eSc_line_5da16caf"/>rectangulaire voutée en plein centre. Les murs
 <lb n="6" facs="#z_33_eSc_line_afe3dc48"/>en sont, comme ceux de tous les autres cachots
 <lb n="7" facs="#z_33_eSc_line_d8b6dc7f"/>revètus complètement d'une épaisse couche de
@@ -1453,27 +1482,26 @@
 <lb n="10" facs="#z_33_eSc_line_4f9553b2"/>préciser la destination. Peut ètre servaient ils à
 <lb n="11" facs="#z_33_eSc_line_34df3d2f"/>la pendaison, peut ètre étaient ils l'un des ins-
 <lb n="12" facs="#z_33_eSc_line_c175c038"/>truments des supplices par le feu, nous ne le
-<lb n="13" facs="#z_33_eSc_line_a43c4b22"/>saurions dire.
-<lb n="14" facs="#z_33_eSc_line_3a64a755"/>Un soupirail recevait l'air de la cour.
-<lb n="15" facs="#z_33_eSc_line_3e134a25"/>Ce premier caveau est en communication avec
+<lb n="13" facs="#z_33_eSc_line_a43c4b22"/>saurions dire.</p>
+<p><lb n="14" facs="#z_33_eSc_line_3a64a755"/>Un soupirail recevait l'air de la cour.</p>
+<p><lb n="15" facs="#z_33_eSc_line_3e134a25"/>Ce premier caveau est en communication avec
 <lb n="16" facs="#z_33_eSc_line_ccb785f8"/>un autre également vouté et cimanté et qui
-<lb n="17" facs="#z_33_eSc_line_46fdc6d9"/>portant le nom de <hi rend="underline">Diefputten</hi> (duits aux voleurs)
+<lb n="17" facs="#z_33_eSc_line_46fdc6d9"/>portant le nom de <hi rend="underline" hand="#ink">Diefputten</hi> (duits aux voleurs)
 <lb n="18" facs="#z_33_eSc_line_b51bda23"/>Il existait en effet au fond de ce cachot une
 <lb n="19" facs="#z_33_eSc_line_ac79e026"/>sorte de puits peu profond où, si l'on encroit
 <lb n="20" facs="#z_33_eSc_line_0ef55be7"/>la chronique, le patient était plongé dans l'eau
 <lb n="21" facs="#z_33_eSc_line_3cfe8daf"/>jusqu'à mi-corps. Du haut de la voute, et
 <lb n="22" facs="#z_33_eSc_line_7e280753"/>à intervalles égaux, des gouttes d'eau glacée
-<lb n="23" facs="#z_33_eSc_line_5b75e5f1"/>lui tombaient sur la tète rasée. Ce supplice
-<lb n="24" facs="#z_33_eSc_line_d0855552"/>aurait dit on été frèquemment pratiqué à certai-
+<lb n="23" facs="#z_33_eSc_line_5b75e5f1"/>lui tombaient sur la tète rasée. Ce supplice
+<lb n="24" facs="#z_33_eSc_line_d0855552"/>aurait dit on été frèquemment pratiqué à certai-
 <lb n="25" facs="#z_33_eSc_line_4993c019"/>ne époque. Nous ne garantissons nullement
-<lb n="26" facs="#z_33_eSc_line_632082f3"/>la véracité de cette assertion.
-<lb n="27" facs="#z_33_eSc_line_ccc2102d"/>A gauche, il existe un tuyau de fer tra-
+<lb n="26" facs="#z_33_eSc_line_632082f3"/>la véracité de cette assertion.</p>
+<p><lb n="27" facs="#z_33_eSc_line_ccc2102d"/>A gauche, il existe un tuyau de fer tra-
 <lb n="28" facs="#z_33_eSc_line_8be0dc69"/>versant la muraile séparative de ce caveau
 <lb n="29" facs="#z_33_eSc_line_aaaf68a0"/>d'avec la chambre de tortures. Malgré
-<lb n="30" facs="#z_33_eSc_line_7948d974"/>19
 <pb n="34" facs="#steen_34"/>
 <pb n="35" facs="#steen_35"/>
-<lb n="1" facs="#z_35_eSc_line_d8089a36"/>20
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_35_eSc_line_d8089a36"/>20</fw>
 <lb n="2" facs="#z_35_eSc_line_e10014f8"/>l'opinion émise par M Génard à savoir que
 <lb n="3" facs="#z_35_eSc_line_d3fd6d8b"/>ce serait là un instrument de la torture par
 <lb n="4" facs="#z_35_eSc_line_3ef04601"/>l'eau, nous pensons avec M le Colonel Wau-
@@ -1481,18 +1509,20 @@
 <lb n="6" facs="#z_35_eSc_line_92945b69"/>de Denys, de cornet acoustique pour entendre
 <lb n="7" facs="#z_35_eSc_line_493f0fb0"/>du Diefputten les paroles prononcées pendant ou
 <lb n="8" facs="#z_35_eSc_line_941be422"/>après la torture par les prisonniers qui y étaient
-<lb n="9" facs="#z_35_eSc_line_a2e89804"/>soumis dans la chambre voisine
-<lb n="10" facs="#z_35_eSc_line_b108c495"/>Tortuurkamer
-<lb n="11" facs="#z_35_eSc_line_6e50e7e7"/>Par une porte sise à gauche de ce cachot
-<lb n="12" facs="#z_35_eSc_line_a9a800cf"/>on entre dans la <hi rend="underline">Tortuurkamer</hi>, chambre
+<lb n="9" facs="#z_35_eSc_line_a2e89804"/>soumis dans la chambre voisine</p>
+          </div>
+          <div type="subsection">
+            <head><lb n="10" facs="#z_35_eSc_line_b108c495"/>Tortuurkamer</head>
+<p><lb n="11" facs="#z_35_eSc_line_6e50e7e7"/>Par une porte sise à gauche de ce cachot
+<lb n="12" facs="#z_35_eSc_line_a9a800cf"/>on entre dans la <hi rend="underline" hand="#ink">Tortuurkamer</hi>, chambre
 <lb n="13" facs="#z_35_eSc_line_2efbd9ae"/>sinistre où comme son nom l'indique, étaient
 <lb n="14" facs="#z_35_eSc_line_360145d0"/>subies les horribles tourments des divers genres
-<lb n="15" facs="#z_35_eSc_line_f46e98a0"/>de tortures mis en pratique au moyen àge.
-<lb n="16" facs="#z_35_eSc_line_e4a2b218"/>La lourde porte de chène qui sépare les
+<lb n="15" facs="#z_35_eSc_line_f46e98a0"/>de tortures mis en pratique au moyen àge.</p>
+<p><lb n="16" facs="#z_35_eSc_line_e4a2b218"/>La lourde porte de chène qui sépare les
 <lb n="17" facs="#z_35_eSc_line_a4afc107"/>deux salles mérite de fixer l'attention du
-<lb n="18" facs="#z_35_eSc_line_86cf0cc8"/>visiteur. Elle est encore toute bardée de fer
-<lb n="19" facs="#z_35_eSc_line_5d9df91c"/>et munie d'une serrure fort curieuse.
-<lb n="20" facs="#z_35_eSc_line_d619363a"/>La Tortuurkamer est plus grande que le
+<lb n="18" facs="#z_35_eSc_line_86cf0cc8"/>visiteur. Elle est encore toute bardée de fer
+<lb n="19" facs="#z_35_eSc_line_5d9df91c"/>et munie d'une serrure fort curieuse.</p>
+<p><lb n="20" facs="#z_35_eSc_line_d619363a"/>La Tortuurkamer est plus grande que le
 <lb n="21" facs="#z_35_eSc_line_19d2c298"/>caveau précédent, elle est également voutée et
 <lb n="22" facs="#z_35_eSc_line_58613357"/>cimentée de façon à ce qu'on ne puisse apercavoir
 <lb n="23" facs="#z_35_eSc_line_4d9659c5"/>sur les murailles aucune aspérité. A droite
@@ -1501,25 +1531,25 @@
 <lb n="26" facs="#z_35_eSc_line_987f326c"/>sont rivés des crochets resenant des chaines qui
 <lb n="27" facs="#z_35_eSc_line_a2c4c3ee"/>portant a leur extremité des carcans.
 <pb n="36" facs="#steen_36"/>
-<lb n="1" facs="#z_36_eSc_line_7194efd0"/>21
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_36_eSc_line_7194efd0"/>21</fw>
 <lb n="2" facs="#z_36_eSc_line_55f27f2c"/>Au haut de la voute, se trouvent deux cram-
-<lb n="3" facs="#z_36_eSc_line_09a8b76c"/>tons de fer pouvant aussi recevoir des chaines.
-<lb n="4" facs="#z_36_eSc_line_417a9118"/>Au milieu de la nuit, on réveillait en
+<lb n="3" facs="#z_36_eSc_line_09a8b76c"/>tons de fer pouvant aussi recevoir des chaines.</p>
+<p><lb n="4" facs="#z_36_eSc_line_417a9118"/>Au milieu de la nuit, on réveillait en
 <lb n="5" facs="#z_36_eSc_line_f4483f0e"/>sursaut le prisonnier dans son premier sommeil
 <lb n="6" facs="#z_36_eSc_line_6c563c66"/>et on l'amenait dans ce caveau terrible. Là, il
 <lb n="7" facs="#z_36_eSc_line_379fa3de"/>était solidement attaché par le cou, par les bras
 <lb n="8" facs="#z_36_eSc_line_f95a088c"/>et les jambes aux carcans fixés à la borne et
-<lb n="9" facs="#z_36_eSc_line_0413b135"/>ces supplices commençaient
-<lb n="10" facs="#z_36_eSc_line_153d2386"/>Quelle variété dans ces tourments ! Le fer,
+<lb n="9" facs="#z_36_eSc_line_0413b135"/>ces supplices commençaient</p>
+<p><lb n="10" facs="#z_36_eSc_line_153d2386"/>Quelle variété dans ces tourments ! Le fer,
 <lb n="11" facs="#z_36_eSc_line_9b6f8f81"/>le feu, l'eau, tout était devenu moyen de
-<lb n="12" facs="#z_36_eSc_line_be366367"/>torture.
-<lb n="13" facs="#z_36_eSc_line_33afa538"/>C'était, la scie, le masque, les poucettes,
-<lb n="14" facs="#z_36_eSc_line_f9af3d89"/>le drap mouillé, les coins, les colliers, les
-<lb n="15" facs="#z_36_eSc_line_9e2135ad"/>brodequins, les bracelets ... On ne saurait à
-<lb n="16" facs="#z_36_eSc_line_ad5fcdb7"/>notre époque se faire une idée du nombre et
-<lb n="17" facs="#z_36_eSc_line_3f54583b"/>de la diversité des supplices inventés par l'ima
-<lb n="18" facs="#z_36_eSc_line_d9c32c3f"/>gination des bourreaux!
-<lb n="19" facs="#z_36_eSc_line_7f5a9a08"/>Lorsque le prisonnier sortait enfin du cachot
+<lb n="12" facs="#z_36_eSc_line_be366367"/>torture.</p>
+<p><lb n="13" facs="#z_36_eSc_line_33afa538"/>C'était<del hand="#ink">ent</del>, la scie, le masque, les poucettes,
+<lb n="14" facs="#z_36_eSc_line_f9af3d89"/>le drap mouillé, les coins, les colliers, les
+<lb n="15" facs="#z_36_eSc_line_9e2135ad"/>brodequins, les bracelets ... On ne saurait à
+<lb n="16" facs="#z_36_eSc_line_ad5fcdb7"/>notre époque se faire une idée du nombre et
+<lb n="17" facs="#z_36_eSc_line_3f54583b"/>de la diversité des supplices inventés par l'ima
+<lb n="18" facs="#z_36_eSc_line_d9c32c3f"/>gination des bourreaux!</p>
+<p><lb n="19" facs="#z_36_eSc_line_7f5a9a08"/>Lorsque le prisonnier sortait enfin du cachot
 <lb n="20" facs="#z_36_eSc_line_6ef7711f"/>il n'était plus que l'ombre de lui mème.
 <lb n="21" facs="#z_36_eSc_line_025400f2"/>Nous en trouvons la preuve rapportée par M
 <lb n="22" facs="#z_36_eSc_line_db957987"/>Génard dans son cataloque que nous avons déja
@@ -1533,20 +1563,20 @@
 <lb n="30" facs="#z_36_eSc_line_1446701c"/>choses qu'on ne saurait lui rendre, mais qu'il
 <lb n="31" facs="#z_36_eSc_line_a26bc334"/>demandait que l'instrument qui avait servi à le
 <pb n="37" facs="#steen_37"/>
-<lb n="1" facs="#z_37_eSc_line_094c29ca"/>22
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_37_eSc_line_094c29ca"/>22</fw>
 <lb n="2" facs="#z_37_eSc_line_f6696c80"/>torturer fut attaché à perpétuité à son cachot
 <lb n="3" facs="#z_37_eSc_line_9656a851"/>comme punition morale de ceux qui l'avaient si
-<lb n="4" facs="#z_37_eSc_line_b75326ce"/>injustement condamné.
-<lb n="5" facs="#z_37_eSc_line_3d0ba677"/>La torture était exercée en présence d'un éche
+<lb n="4" facs="#z_37_eSc_line_b75326ce"/>injustement condamné.</p>
+<p><lb n="5" facs="#z_37_eSc_line_3d0ba677"/>La torture était exercée en présence d'un éche
 <lb n="6" facs="#z_37_eSc_line_9e7a0ed3"/>vin et de medecins et apothicaires - A cet effet
 <lb n="7" facs="#z_37_eSc_line_dc234224"/>un banc était placé contre le mure faisant face
-<lb n="8" facs="#z_37_eSc_line_aa3bc4c8"/>à la borne.
-<lb n="9" facs="#z_37_eSc_line_25bff3d9"/>On a souvent attribué aux moines et aux
+<lb n="8" facs="#z_37_eSc_line_aa3bc4c8"/>à la borne.</p>
+<p><lb n="9" facs="#z_37_eSc_line_25bff3d9"/>On a souvent attribué aux moines et aux
 <lb n="10" facs="#z_37_eSc_line_ca59145a"/>prètres du moyen age l'invention des tortures com-
 <lb n="11" facs="#z_37_eSc_line_c1eab197"/>me moyen de prouver l'hérésie, et on a fait
 <lb n="12" facs="#z_37_eSc_line_ddbbb80e"/>à l'inquisition une réputation plus mauvaise
-<lb n="13" facs="#z_37_eSc_line_1fa76de4"/>qu'elle ne le mérite
-<lb n="14" facs="#z_37_eSc_line_4883633a"/>Il en bien certain que de la part d'hommes
+<lb n="13" facs="#z_37_eSc_line_1fa76de4"/>qu'elle ne le mérite</p>
+<p><lb n="14" facs="#z_37_eSc_line_4883633a"/>Il en bien certain que de la part d'hommes
 <lb n="15" facs="#z_37_eSc_line_c4535ba5"/>agissant au nom de la religion chrétienne, les
 <lb n="16" facs="#z_37_eSc_line_684272cc"/>supplices infligés aux dissidants sont autant de
 <lb n="17" facs="#z_37_eSc_line_88cb5313"/>monstruosités, ..... mais il faut tenir compte des
@@ -1555,21 +1585,21 @@
 <lb n="20" facs="#z_37_eSc_line_f6472453"/>ne faut pas perdre de vue que si le juge religieuse
 <lb n="21" facs="#z_37_eSc_line_c1b7328f"/>a continué et mème augmenté les moyens de
 <lb n="22" facs="#z_37_eSc_line_30bfbfc3"/>faire souffrir, le juge civil, du moyen âge lui
-<lb n="23" facs="#z_37_eSc_line_9fe6a350"/>avait ouvert la voie et lui avait donné l'exemple
-<lb n="24" facs="#z_37_eSc_line_f83ed3b5"/>Mais jetons un voile sur ces horreurs et
-<lb n="25" facs="#z_37_eSc_line_b5397ab9"/>reprenons notre visite au Steen.
-<lb n="26" facs="#z_37_eSc_line_4a1b9322"/>Nous revenons sur nos pas et nous traversons
+<lb n="23" facs="#z_37_eSc_line_9fe6a350"/>avait ouvert la voie et lui avait donné l'exemple</p>
+<p><lb n="24" facs="#z_37_eSc_line_f83ed3b5"/>Mais jetons un voile sur ces horreurs et
+<lb n="25" facs="#z_37_eSc_line_b5397ab9"/>reprenons notre visite au Steen.</p>
+<p><lb n="26" facs="#z_37_eSc_line_4a1b9322"/>Nous revenons sur nos pas et nous traversons
 <lb n="27" facs="#z_37_eSc_line_6ad7c064"/>à nouveau les deux caveaux déja visités pour
-<lb n="28" facs="#z_37_eSc_line_3e77bcee"/>nous rendre à l'escalier.
-<lb n="29" facs="#z_37_eSc_line_09e959f4"/>A gauche se trouve encore un cachot de
+<lb n="28" facs="#z_37_eSc_line_3e77bcee"/>nous rendre à l'escalier.</p>
+<p><lb n="29" facs="#z_37_eSc_line_09e959f4"/>A gauche se trouve encore un cachot de
 <lb n="30" facs="#z_37_eSc_line_77ad50a0"/>mème nature que les autres et qui servait
 <lb n="31" facs="#z_37_eSc_line_ef68a4c8"/>aux supplices par suspension et peut ètre par
 <pb n="38" facs="#steen_38"/>
-<lb n="1" facs="#z_38_eSc_line_f770e4d0"/>23
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_38_eSc_line_f770e4d0"/>23</fw>
 <lb n="2" facs="#z_38_eSc_line_ce98ea52"/>écartèlement. On y voit du moins des anneaux
 <lb n="3" facs="#z_38_eSc_line_d81ecfa8"/>scellés aux murailles de façon à permettre d'exercer
-<lb n="4" facs="#z_38_eSc_line_12b35d40"/>ce mode de torture.
-<lb n="5" facs="#z_38_eSc_line_49553d46"/>Une porte fait communiquer ce caveau avec un
+<lb n="4" facs="#z_38_eSc_line_12b35d40"/>ce mode de torture.</p>
+<p><lb n="5" facs="#z_38_eSc_line_49553d46"/>Une porte fait communiquer ce caveau avec un
 <lb n="6" facs="#z_38_eSc_line_e8a194b6"/>autre situé sous la porte d'entrée du Steen et dont
 <lb n="7" facs="#z_38_eSc_line_b0b47dd4"/>La destination était toute spéciale. Il est plus
 <lb n="8" facs="#z_38_eSc_line_6037a875"/>petit, et les murs en sont plus parfaitement ci-
@@ -1589,23 +1619,23 @@
 <lb n="22" facs="#z_38_eSc_line_52719873"/>on comprend que si par un travail incessant
 <lb n="23" facs="#z_38_eSc_line_26975bb6"/>il pouvait prolonger son agonie, dès que les
 <lb n="24" facs="#z_38_eSc_line_ab1004e1"/>forces lui manquaient, la citerne se remplissait
-<lb n="25" facs="#z_38_eSc_line_3294a038"/>d'eau ......
-<lb n="26" facs="#z_38_eSc_line_6149f19c"/>Si l'on descend dans les Souterrains par
+<lb n="25" facs="#z_38_eSc_line_3294a038"/>d'eau ......</p>
+<p><lb n="26" facs="#z_38_eSc_line_6149f19c"/>Si l'on descend dans les Souterrains par
 <lb n="27" facs="#z_38_eSc_line_f755d5e1"/>l'escalier de la prison des femmes, on trouve
 <lb n="28" facs="#z_38_eSc_line_8e2ee733"/>à gauche un caveau sans prise d'air, puis
 <pb n="39" facs="#steen_39"/>
-<lb n="1" facs="#z_39_eSc_line_7e81ba8a"/>24
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_39_eSc_line_7e81ba8a"/>24</fw>
 <lb n="2" facs="#z_39_eSc_line_a943c4f5"/>au fond duquel se trouve une porte aujour-
 <lb n="3" facs="#z_39_eSc_line_19fe7654"/>d'hui murée, qui ouvrait autrefois sur les
-<lb n="4" facs="#z_39_eSc_line_483ee512"/>caves <del hand="#ink">du</del> marché au poisson appartenant
+<lb n="4" facs="#z_39_eSc_line_483ee512"/>caves <subst><add hand="#ink" place="over">du</add><del hand="#pencil">m</del></subst> marché au poisson appartenant
 <lb n="5" facs="#z_39_eSc_line_43e22f42"/>alors au Steen. Peut ètre un jour, si la
-<lb n="6" facs="#z_39_eSc_line_6706f4e3"/>Ville d'Anvers, bien inspirée, renonce à son <add hand="#pencil" place="above">voit couronner les efforts qu'elle fait</add>
-<lb n="7" facs="#z_39_eSc_line_1e78d776"/>intention <add hand="#pencil" place="above">pour impecher la</add> de demoli<subst><del hand="#pencil">r</del><add hand="#pencil" place="over">tion</add></subst> <add hand="#pencil" place="above">de</add> ce vieux vertige des temps
+<lb n="6" facs="#z_39_eSc_line_6706f4e3"/>Ville d'Anvers, <subst><add hand="#pencil" place="above">voit couronner les efforts qu'elle fait</add><del type="implied">bien inspirée, renonce à son</del> </subst>
+<lb n="7" facs="#z_39_eSc_line_1e78d776"/><subst><add hand="#pencil" place="above">pour impecher la</add><del hand="#pencil">intention</del></subst> de demoli<subst><del hand="#pencil">r</del><add hand="#pencil" place="over">tion</add></subst> <add hand="#pencil" place="above">de</add> ce vieux vertige des temps
 <lb n="8" facs="#z_39_eSc_line_65c2f3df"/>anciens, ces caves seront elles restituées au
 <lb n="9" facs="#z_39_eSc_line_b5f5da33"/>monument, ce qui le compléterait et lui rendrait
 <lb n="10" facs="#z_39_eSc_line_a442d95a"/>absolument ses anciennes dimensions et sa
-<lb n="11" facs="#z_39_eSc_line_7a6055cd"/>disposition primitive.
-<lb n="12" facs="#z_39_eSc_line_9b2f234a"/>Le premier caveau près de l'escalier commu-
+<lb n="11" facs="#z_39_eSc_line_7a6055cd"/>disposition primitive.</p>
+<p><lb n="12" facs="#z_39_eSc_line_9b2f234a"/>Le premier caveau près de l'escalier commu-
 <lb n="13" facs="#z_39_eSc_line_0c6a8831"/>nique avec une grande salle qui s'éteud sous
 <lb n="14" facs="#z_39_eSc_line_1bd349c3"/>la cour. Nous avons déja dit qu'une trappe
 <lb n="15" facs="#z_39_eSc_line_f316e103"/>fermait au centre de la cour une ouverture
@@ -1618,35 +1648,38 @@
 <lb n="22" facs="#z_39_eSc_line_7919733e"/>fermé et situé dans cette cave. Il est bien
 <lb n="23" facs="#z_39_eSc_line_ebf6f0b7"/>clair en effet qu'on ne pouvait laisser long
 <lb n="24" facs="#z_39_eSc_line_64ac7ffc"/>temps dans ce caveau ouvrant sur la cour des
-<lb n="25" facs="#z_39_eSc_line_316ff6df"/>corps en putréfaction.
-<lb n="26" facs="#z_39_eSc_line_370dc07d"/>Nous donnons ces détails sous toutes réserves,
+<lb n="25" facs="#z_39_eSc_line_316ff6df"/>corps en putréfaction.</p>
+<p><lb n="26" facs="#z_39_eSc_line_370dc07d"/>Nous donnons ces détails sous toutes réserves,
 <lb n="27" facs="#z_39_eSc_line_5a6bcf76"/>des personnes extrèmement compétentes nous ayant
 <lb n="28" facs="#z_39_eSc_line_d0f7890c"/>affirmé que très peu d'exécutions ont eu lieu
-<lb n="29" facs="#z_39_eSc_line_8d8184f1"/>au Steen.
-<lb n="30" facs="#z_39_eSc_line_836db778"/>De l'autre coté de l'escalier, se trouve en-
+<lb n="29" facs="#z_39_eSc_line_8d8184f1"/>au Steen.</p>
+<p><lb n="30" facs="#z_39_eSc_line_836db778"/>De l'autre coté de l'escalier, se trouve en-
 <lb n="31" facs="#z_39_eSc_line_b2929457"/>core un cachot qui confine à celui où l'on
-<lb n="32" facs="#z_39_eSc_line_58e34b7d"/>noyait les hommes.
+<lb n="32" facs="#z_39_eSc_line_58e34b7d"/>noyait les hommes.</p>
 <pb n="40" facs="#steen_40"/>
-<lb n="1" facs="#z_40_eSc_line_60163c1d"/>25
-<lb n="2" facs="#z_40_eSc_line_1cd093e0"/>Une remarque à faire, c'est que les caveaux
+<fw type="pageNum" place="top-left" hand="#ink"><lb n="1" facs="#z_40_eSc_line_60163c1d"/>25</fw>
+<p><lb n="2" facs="#z_40_eSc_line_1cd093e0"/>Une remarque à faire, c'est que les caveaux
 <lb n="3" facs="#z_40_eSc_line_07ae373b"/>de gauche situés sous la prison des femmes
 <lb n="4" facs="#z_40_eSc_line_1963ff9e"/>et qui vraisemblablement leur étaient affectés,
 <lb n="5" facs="#z_40_eSc_line_6650cecc"/>ne portent point comme ceux de droite de
 <lb n="6" facs="#z_40_eSc_line_ecf517f1"/>crampons ni de crochets fixés aux voutes. Cette
 <lb n="7" facs="#z_40_eSc_line_1829e495"/>observation nous fait croire que les supplices
 <lb n="8" facs="#z_40_eSc_line_e00cda57"/>infligés aux femmes n'étaient pas <add hand="#ink" place="above">sanglants</add> comme
-<lb n="9" facs="#z_40_eSc_line_c1b8507e"/>ceux que souffraient les hommes.
-<lb n="10" facs="#z_40_eSc_line_eaa79aaf"/>La morale comme on l'entendait alors s'y
+<lb n="9" facs="#z_40_eSc_line_c1b8507e"/>ceux que souffraient les hommes.</p>
+<p><lb n="10" facs="#z_40_eSc_line_eaa79aaf"/>La morale comme on l'entendait alors s'y
 <lb n="11" facs="#z_40_eSc_line_63cebeca"/>serait du reste sans doute opposée. On procé
 <lb n="12" facs="#z_40_eSc_line_000e358f"/>dait à leur égard pensons nous, simpleement
 <lb n="13" facs="#z_40_eSc_line_525895ce"/>par voie d'étouffement, d'inanition, immersion
 <lb n="14" facs="#z_40_eSc_line_bb742234"/>enfin par des modes qui n'amenaient pas d'effu
-<lb n="15" facs="#z_40_eSc_line_d71fe5ca"/>sion de sang
+<lb n="15" facs="#z_40_eSc_line_d71fe5ca"/>sion de sang</p>
+          </div>
+        </div>
+        <div type="section" n="3">
 <pb n="41" facs="#steen_41"/>
-<lb n="1" facs="#z_41_eSc_line_21c1c3f8"/>26
-<lb n="2" facs="#z_41_eSc_line_81143ddd"/>§ III
-<lb n="3" facs="#z_41_eSc_line_a20ee2dc"/>Instruments de Torture.
-<lb n="4" facs="#z_41_eSc_line_b9b60ce6"/>En 1794, les instruments de tortures étaient au
+<fw type="pageNum" place="top-right" hand="#ink"><lb n="1" facs="#z_41_eSc_line_21c1c3f8"/>26</fw>
+          <head type="number"><lb n="2" facs="#z_41_eSc_line_81143ddd"/>§ III</head>
+          <head type="title"><lb n="3" facs="#z_41_eSc_line_a20ee2dc"/>Instruments de Torture.</head>
+<p><lb n="4" facs="#z_41_eSc_line_b9b60ce6"/>En 1794, les instruments de tortures étaient au
 <lb n="5" facs="#z_41_eSc_line_41193725"/>complet dans le Steen: Lors de l'invasion
 <lb n="6" facs="#z_41_eSc_line_30c57d28"/>francaise, la plupart d'entre eux fut brulée
 <lb n="7" facs="#z_41_eSc_line_755883a1"/>ou aneantíe - Il répugnait au peuple fran-
@@ -1655,8 +1688,8 @@
 <lb n="10" facs="#z_41_eSc_line_dd70e616"/>oubliés ou laissés a dessein au Steen, les uns
 <lb n="11" facs="#z_41_eSc_line_1fce7eb9"/>furent envoyés dit-on a certains musées et les
 <lb n="12" facs="#z_41_eSc_line_1f7bbf15"/>autres, c'est le plus petit nombre resterant à
-<lb n="13" facs="#z_41_eSc_line_c7bb67a7"/>Anvers.
-<lb n="14" facs="#z_41_eSc_line_6ce99aa0"/>Nous nous sommes rendu a la porte de Hal
+<lb n="13" facs="#z_41_eSc_line_c7bb67a7"/>Anvers.</p>
+<p><lb n="14" facs="#z_41_eSc_line_6ce99aa0"/>Nous nous sommes rendu a la porte de Hal
 <lb n="15" facs="#z_41_eSc_line_05684b91"/>a Bruxelles et nous avons fouillé de tous cotés
 <lb n="16" facs="#z_41_eSc_line_f94171bb"/>pour retrouver trace de ces instruments. Ce n'est
 <lb n="17" facs="#z_41_eSc_line_32099bb9"/>qu'avec bien des difficultés que nous avons pu
@@ -1664,54 +1697,54 @@
 <lb n="19" facs="#z_41_eSc_line_2befab8b"/>ci contre. - Tous ne proviennent pas proba
 <lb n="20" facs="#z_41_eSc_line_45cddaca"/>blement de la vieille prison d'Anvers, mais
 <lb n="21" facs="#z_41_eSc_line_1fb6a5db"/>il est constant que des instruments analogue
-<lb n="22" facs="#z_41_eSc_line_ecadcf5f"/>y etaient en usage
+<lb n="22" facs="#z_41_eSc_line_ecadcf5f"/>y etaient en usage</p>
 <pb n="42" facs="#steen_42"/>
 <pb n="43" facs="#steen_43"/>
-<lb n="1" facs="#z_43_eSc_line_48df9d91"/>27
-<lb n="2" facs="#z_43_eSc_line_804954ec"/>On trouvera (Planche 11) en A une hache
+<fw type="pageNum" place="top-right" hand="#ink"><lb n="1" facs="#z_43_eSc_line_48df9d91"/>27</fw>
+<p><lb n="2" facs="#z_43_eSc_line_804954ec"/>On trouvera (Planche 11) en A une hache
 <lb n="3" facs="#z_43_eSc_line_06c4c09a"/>et un couteau servant à couper la main
 <lb n="4" facs="#z_43_eSc_line_4085186a"/>notamment de ceux qui avaient le malheur
 <lb n="5" facs="#z_43_eSc_line_dc8c4d36"/>de toucher le fauteuil ou siégeait le Président
 <lb n="6" facs="#z_43_eSc_line_00646861"/>fauteuil qu'on devait, disait il, respecter comme
 <lb n="7" facs="#z_43_eSc_line_fa551d8d"/>lui mème. Le fauteuil se voit encore dans
-<lb n="8" facs="#z_43_eSc_line_c7119a6f"/>une des Sallas du Steen.
-<lb n="9" facs="#z_43_eSc_line_10216214"/>En B, une scie,
-<lb n="10" facs="#z_43_eSc_line_16593f2c"/>En C, deux carcans réunis par des chaines
-<lb n="11" facs="#z_43_eSc_line_66299713"/>et servant à serrer les bras.
-<lb n="12" facs="#z_43_eSc_line_f16f62c0"/>En D, des masses de fer pour augmenter
+<lb n="8" facs="#z_43_eSc_line_c7119a6f"/>une des Sallas du Steen.</p>
+<p><lb n="9" facs="#z_43_eSc_line_10216214"/>En B, une scie,</p>
+<p><lb n="10" facs="#z_43_eSc_line_16593f2c"/>En C, deux carcans réunis par des chaines
+<lb n="11" facs="#z_43_eSc_line_66299713"/>et servant à serrer les bras.</p>
+<p><lb n="12" facs="#z_43_eSc_line_f16f62c0"/>En D, des masses de fer pour augmenter
 <lb n="13" facs="#z_43_eSc_line_63986f92"/>le poids de ceux que l'on suspendait ou pour
-<lb n="14" facs="#z_43_eSc_line_671e4810"/>frapper
-<lb n="15" facs="#z_43_eSc_line_fc7f8057"/>En E un collier de force muni de tous
+<lb n="14" facs="#z_43_eSc_line_671e4810"/>frapper</p>
+<p><lb n="15" facs="#z_43_eSc_line_fc7f8057"/>En E un collier de force muni de tous
 <lb n="16" facs="#z_43_eSc_line_a26aca76"/>cotés à l'interieur de pointes de fer rivées et
-<lb n="17" facs="#z_43_eSc_line_dd01ce18"/>qui entraiant dans le cou au moindre mouvement.
-<lb n="18" facs="#z_43_eSc_line_b52d3137"/>En F un carcan destiné à serrer les jambes
-<lb n="19" facs="#z_43_eSc_line_e160ad22"/>En G un carcan destiné a rassembler et a
+<lb n="17" facs="#z_43_eSc_line_dd01ce18"/>qui entraiant dans le cou au moindre mouvement.</p>
+<p><lb n="18" facs="#z_43_eSc_line_b52d3137"/>En F un carcan destiné à serrer les jambes</p>
+<p><lb n="19" facs="#z_43_eSc_line_e160ad22"/>En G un carcan destiné a rassembler et a
 <lb n="20" facs="#z_43_eSc_line_97ac1a82"/>serrer les bras séparés seulement par une mince
-<lb n="21" facs="#z_43_eSc_line_af340df6"/>cloison.
-<lb n="22" facs="#z_43_eSc_line_9f13dd22"/>En H un autre carcan dont l'une des extré
+<lb n="21" facs="#z_43_eSc_line_af340df6"/>cloison.</p>
+<p><lb n="22" facs="#z_43_eSc_line_9f13dd22"/>En H un autre carcan dont l'une des extré
 <lb n="23" facs="#z_43_eSc_line_2c3a0863"/>mités etait fixée au mur et l'autre portait
 <lb n="24" facs="#z_43_eSc_line_cf41ce88"/>un collier destiné a serrer le cou du patient
 <lb n="25" facs="#z_43_eSc_line_bc5cfa07"/>vers le melieu de la tige, se trouvait un autre
 <lb n="26" facs="#z_43_eSc_line_bad170ab"/>appâreil dont la destination était de recevoir les
-<lb n="27" facs="#z_43_eSc_line_b896c3a4"/>deux bras assemblés comme dans la figure G.
+<lb n="27" facs="#z_43_eSc_line_b896c3a4"/>deux bras assemblés comme dans la figure G.</p>
 <pb n="44" facs="#steen_44"/>
 <pb n="45" facs="#steen_45"/>
-<lb n="1" facs="#z_45_eSc_line_acf56fbe"/>28
-<lb n="2" facs="#z_45_eSc_line_b5ec4e58"/>En <hi rend="underline">a</hi> (Planche 12) nous representons les poucettes
+<fw type="pageNum" place="top-right" hand="#ink"><lb n="1" facs="#z_45_eSc_line_acf56fbe"/>28</fw>
+<p><lb n="2" facs="#z_45_eSc_line_b5ec4e58"/>En <hi rend="underline" hand="#ink">a</hi> (Planche 12) nous representons les poucettes
 <lb n="3" facs="#z_45_eSc_line_22727e14"/>petit instrument de fer où l'on introduisait les
 <lb n="4" facs="#z_45_eSc_line_aef114f4"/>pouces du prévenu qu'on serrait ensuite en
 <lb n="5" facs="#z_45_eSc_line_341f2e11"/>tournant la vis placée au dessus, jusqu'a écra
-<lb n="6" facs="#z_45_eSc_line_ab9f98b9"/>sement des os. -
-<lb n="7" facs="#z_45_eSc_line_07f75d57"/>Un cadenas etait adapté à l'instrument
-<lb n="8" facs="#z_45_eSc_line_bec456b7"/>et en assurait la fixité.
-<lb n="9" facs="#z_45_eSc_line_b352db34"/>En b. le masque de punition. La tète du
+<lb n="6" facs="#z_45_eSc_line_ab9f98b9"/>sement des os. -</p>
+<p><lb n="7" facs="#z_45_eSc_line_07f75d57"/>Un cadenas etait adapté à l'instrument
+<lb n="8" facs="#z_45_eSc_line_bec456b7"/>et en assurait la fixité.</p>
+<p><lb n="9" facs="#z_45_eSc_line_b352db34"/>En b. le masque de punition. La tète du
 <lb n="10" facs="#z_45_eSc_line_ab2d44e9"/>patient était introduite dans cette sorte de
 <lb n="11" facs="#z_45_eSc_line_bd3959e8"/>casque, Une bande de fer (1) lui maintenait
 <lb n="12" facs="#z_45_eSc_line_e1d7a5a5"/>le derrière de sa tète - Le nez était aplati par
 <lb n="13" facs="#z_45_eSc_line_177b5ba4"/>une plaque également en fer (2) portant à son
 <lb n="14" facs="#z_45_eSc_line_e31dd99e"/>extrémité inférieure (7) un crochet qui permettait
-<lb n="15" facs="#z_45_eSc_line_85ab611d"/>de l'attacher.
-<lb n="16" facs="#z_45_eSc_line_9e4188df"/>Devant les yeux se trouvaient deux longues
+<lb n="15" facs="#z_45_eSc_line_85ab611d"/>de l'attacher.</p>
+<p><lb n="16" facs="#z_45_eSc_line_9e4188df"/>Devant les yeux se trouvaient deux longues
 <lb n="17" facs="#z_45_eSc_line_ed93a97e"/>pointes de fer (3-3) de façon a forcer les re-
 <lb n="18" facs="#z_45_eSc_line_40bfbb56"/>gards à en suivre la direction qui convergeait
 <lb n="19" facs="#z_45_eSc_line_e933234b"/>un peu - La bouche était serrée par une
@@ -1719,18 +1752,19 @@
 <lb n="21" facs="#z_45_eSc_line_4154d963"/>était adapté un conduit (6) par où on introdui
 <lb n="22" facs="#z_45_eSc_line_4e5c894b"/>sait dans la bouche une nourriture liquide. Le
 <lb n="23" facs="#z_45_eSc_line_6736a977"/>menton était maintenu serré par une mentonniere
-<lb n="24" facs="#z_45_eSc_line_58572750"/>(5) -
-<lb n="25" facs="#z_45_eSc_line_2a7ecdd8"/>Enfin derrière, au bas de la bande I, etait rivé
+<lb n="24" facs="#z_45_eSc_line_58572750"/>(5) -</p>
+<p><lb n="25" facs="#z_45_eSc_line_2a7ecdd8"/>Enfin derrière, au bas de la bande I, etait rivé
 <lb n="26" facs="#z_45_eSc_line_6b05ca4e"/>un anneau (8) par lequel on fixait la position de
-<lb n="27" facs="#z_45_eSc_line_7b84b441"/>la tete du patient.
-<lb n="28" facs="#z_45_eSc_line_17849366"/>On resistait rarement plus de quelques jours à
-<lb n="29" facs="#z_45_eSc_line_36dc8159"/>ce supplice infernal.
-<lb n="30" facs="#z_45_eSc_line_4959c490"/>Fin
-<lb n="31" facs="#z_45_eSc_line_231bae3a"/>11 X<hi rend="superscript">bre</hi> 78.
+<lb n="27" facs="#z_45_eSc_line_7b84b441"/>la tete du patient.</p>
+<p><lb n="28" facs="#z_45_eSc_line_17849366"/>On resistait rarement plus de quelques jours à
+<lb n="29" facs="#z_45_eSc_line_36dc8159"/>ce supplice infernal.</p>
+        </div>
+        <trailer><lb n="30" facs="#z_45_eSc_line_4959c490"/>Fin</trailer>
+        <closer><dateline><date when="1878-12-11"><lb n="31" facs="#z_45_eSc_line_231bae3a"/>11 X<hi rend="superscript">bre</hi> 78.</date></dateline></closer>
+      </div>
 <pb n="46" facs="#steen_46"/>
 <pb n="47" facs="#steen_47"/>
 <pb n="48" facs="#steen_48"/>
-</p>
     </body>
   </text>
 </TEI>
