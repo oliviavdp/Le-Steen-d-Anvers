@@ -11,6 +11,12 @@
     <publicationStmt><p>Digital Edition, Text as Data, Universiteit Antwerpen, 2026-2027.</p></publicationStmt>
     <sourceDesc><p>Manuscript, 1878. Universiteitsbibliotheek Antwerpen. Images CC BY 4.0, provided by Bijzondere Collecties van de UAntwerpen. </p></sourceDesc>
   </fileDesc>
+  <encodingDesc>
+  <editorialDecl>
+    <p>Semi-diplomatic transcription. Spelling, accents and line breaks follow the manuscript, including the author's own errors. Words divided over two lines are marked with break="no".</p>
+    <p>Deletions and additions are encoded with del and add; the hand attribute separates ink from pencil.</p>
+  </editorialDecl>
+</encodingDesc>
   <profileDesc>
     <handNotes>
       <handNote xml:id="ink" medium="ink">First version in ink.</handNote>
